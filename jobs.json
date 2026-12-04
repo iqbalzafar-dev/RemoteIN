@@ -1,5 +1,40 @@
 [
  {
+  "id": "ab-clickhouse-b9328336-950b-402c-bd15-ad42d905aaa0",
+  "title": "Strategic Account Executive - Korea",
+  "company": "Clickhouse",
+  "location": "APJ",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobs.ashbyhq.com/clickhouse/b9328336-950b-402c-bd15-ad42d905aaa0",
+  "date": "2026-12-04T00:54:33+00:00",
+  "dateAdded": "2026-12-04T00:54:33+00:00"
+ },
+ {
+  "id": "ab-scribe-87fd4e64-5838-437d-8e6a-6a566c8b28ba",
+  "title": "Manager, Customer Success (Enterprise)",
+  "company": "Scribe",
+  "location": "Remote - Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobs.ashbyhq.com/scribe/87fd4e64-5838-437d-8e6a-6a566c8b28ba",
+  "date": "2026-12-03T21:45:00+00:00",
+  "dateAdded": "2026-12-03T21:45:00+00:00"
+ },
+ {
+  "id": "rm-1749306",
+  "title": "Freelance Copywriter",
+  "company": "Coalition Technologies ",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+  "source": "Remotive",
+  "sourceUrl": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+  "date": "2026-12-02T20:02:27+00:00",
+  "dateAdded": "2026-12-02T20:02:27+00:00"
+ },
+ {
   "id": "gh-buildkite-5498558008",
   "title": "Enterprise Account Executive",
   "company": "Buildkite",
@@ -6767,7 +6802,7 @@
  },
  {
   "id": "gh-gitlab-8829837002",
-  "title": "Senior Solutions Architect",
+  "title": "Senior Solutions Architect (Mumbai)",
   "company": "Gitlab",
   "location": "Remote, India; India",
   "category": "Tech",
@@ -7168,17 +7203,6 @@
   "dateAdded": "2026-09-25T07:30:49+00:00"
  },
  {
-  "id": "gh-twilio-8213730",
-  "title": "Personalized Support Engineer",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8213730",
-  "date": "2026-09-23T13:59:26+00:00",
-  "dateAdded": "2026-09-23T13:59:26+00:00"
- },
- {
   "id": "lv-netomi-929d62de-1e00-4b54-ba38-3378cc440fb2",
   "title": "Data Engineer II",
   "company": "Netomi",
@@ -7235,9 +7259,9 @@
  },
  {
   "id": "ab-clickhouse-c832d609-ec6c-4f0f-8808-269e804846b6",
-  "title": "Senior Engineering Manager, Postgres",
+  "title": "Engineering Manager, Postgres",
   "company": "Clickhouse",
-  "location": "India; France; United Kingdom; Germany; The Netherlands",
+  "location": "United States; Canada; France; United Kingdom; Germany; The Netherlands; India",
   "category": "Tech",
   "remoteType": "confirmed",
   "url": "https://jobs.ashbyhq.com/clickhouse/c832d609-ec6c-4f0f-8808-269e804846b6",
@@ -7248,7 +7272,7 @@
   "id": "gh-gitlab-8775507002",
   "title": "Intermediate Backend Engineer, India",
   "company": "Gitlab",
-  "location": "Bangalore, India",
+  "location": "Bangalore, India; India",
   "category": "Tech",
   "remoteType": "confirmed",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8775507002",
@@ -7259,7 +7283,7 @@
   "id": "gh-gitlab-8775136002",
   "title": "Staff Backend Engineer, India",
   "company": "Gitlab",
-  "location": "Bangalore, India",
+  "location": "Bangalore, India; India",
   "category": "Tech",
   "remoteType": "confirmed",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8775136002",
@@ -7380,7 +7404,7 @@
   "id": "gh-gitlab-8716143002",
   "title": "Senior Backend Engineer, India",
   "company": "Gitlab",
-  "location": "Bangalore, India",
+  "location": "Bangalore, India; India",
   "category": "Tech",
   "remoteType": "confirmed",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8716143002",
@@ -7551,6 +7575,17 @@
   "url": "https://job-boards.greenhouse.io/twilio/jobs/7781659",
   "date": "2026-06-30T05:16:56+00:00",
   "dateAdded": "2026-06-30T05:16:56+00:00"
+ },
+ {
+  "id": "gh-twilio-8007449",
+  "title": "Senior/Staff Applied Research Software Engineer",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8007449",
+  "date": "2026-06-16T13:01:03+00:00",
+  "dateAdded": "2026-06-16T13:01:03+00:00"
  },
  {
   "id": "gh-twilio-7966928",
