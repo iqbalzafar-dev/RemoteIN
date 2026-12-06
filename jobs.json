@@ -1950,6 +1950,19 @@
   "dateAdded": "2026-12-04T17:01:36+00:00"
  },
  {
+  "id": "rm-1185979",
+  "title": "Freelance Writer",
+  "company": "IAPWE",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+  "source": "Remotive",
+  "sourceUrl": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+  "date": "2026-12-04T16:53:08+00:00",
+  "dateAdded": "2026-12-04T16:53:08+00:00"
+ },
+ {
   "id": "hm-https://himalayas.app/companies/volga-partners/jobs/professional-technical-sme-ai-evaluator-t2",
   "title": "Professional & Technical SME | AI Evaluator | T2",
   "company": "Volga Partners",
@@ -2596,6 +2609,17 @@
   "sourceUrl": "https://himalayas.app/companies/wikimedia-foundation/jobs/senior-software-engineer-security?utm_source=api",
   "date": "2026-12-04T05:59:49+00:00",
   "dateAdded": "2026-12-04T05:59:49+00:00"
+ },
+ {
+  "id": "gh-twilio-8437972",
+  "title": "Technical Support Engineer 2",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
+  "date": "2026-12-04T05:53:49+00:00",
+  "dateAdded": "2026-12-04T05:53:49+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/kinship-ventures/jobs/people-operations-talent-manager",
@@ -6630,26 +6654,15 @@
   "dateAdded": "2026-11-06T07:39:58+00:00"
  },
  {
-  "id": "gh-twilio-8346263",
+  "id": "gh-twilio-8334053",
   "title": "Phone Number specialist 1",
   "company": "Twilio",
   "location": "Remote - India",
   "category": "Non-Tech",
   "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8346263",
-  "date": "2026-11-05T15:03:53+00:00",
-  "dateAdded": "2026-11-05T15:03:53+00:00"
- },
- {
-  "id": "gh-twilio-8028473",
-  "title": "Technical Support Engineer 2",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
-  "date": "2026-11-05T14:57:26+00:00",
-  "dateAdded": "2026-11-05T14:57:26+00:00"
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8334053",
+  "date": "2026-11-05T15:01:06+00:00",
+  "dateAdded": "2026-11-05T15:01:06+00:00"
  },
  {
   "id": "gh-gitlab-8926435002",
