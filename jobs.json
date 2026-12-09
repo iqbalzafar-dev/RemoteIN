@@ -1,5 +1,27 @@
 [
  {
+  "id": "ab-ashby-ab716e84-25c6-4031-a958-30979dfcbb57",
+  "title": "Technical Support Engineer - APAC",
+  "company": "Ashby",
+  "location": "Remote - APAC",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobs.ashbyhq.com/Ashby/ab716e84-25c6-4031-a958-30979dfcbb57",
+  "date": "2026-12-08T23:25:13+00:00",
+  "dateAdded": "2026-12-08T23:25:13+00:00"
+ },
+ {
+  "id": "ab-elevenlabs-258de005-ab84-4cc7-9a59-1df0c74a12b8",
+  "title": "B2B Marketing - India",
+  "company": "Elevenlabs",
+  "location": "Remote; India",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobs.ashbyhq.com/ElevenLabs/258de005-ab84-4cc7-9a59-1df0c74a12b8",
+  "date": "2026-12-08T06:23:07+00:00",
+  "dateAdded": "2026-12-08T06:23:07+00:00"
+ },
+ {
   "id": "hm-https://himalayas.app/companies/lumine-group/jobs/database-developer",
   "title": "Database Developer",
   "company": "Lumine Group",
@@ -570,6 +592,17 @@
   "sourceUrl": "https://himalayas.app/companies/ey/jobs/sap-entitlement-management-support-offshore-manager-noida-up-in-201301?utm_source=api",
   "date": "2026-12-07T15:12:08+00:00",
   "dateAdded": "2026-12-07T15:12:08+00:00"
+ },
+ {
+  "id": "lv-netomi-fafd6f57-0ea3-462f-a1a8-50eb5e100ea5",
+  "title": "SDET II",
+  "company": "Netomi",
+  "location": "Gurugram; India",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobs.lever.co/netomi/fafd6f57-0ea3-462f-a1a8-50eb5e100ea5",
+  "date": "2026-12-07T14:21:25+00:00",
+  "dateAdded": "2026-12-07T14:21:25+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/busuu/jobs/freelance-dutch-teacher-remote",
@@ -4212,17 +4245,6 @@
   "dateAdded": "2026-12-04T16:41:02+00:00"
  },
  {
-  "id": "lv-outreach-3280dd18-b1b6-411f-9edd-41c9093acdeb",
-  "title": "Senior Technical Support Engineer - India (5:30 AM IST to 2:30 PM IST)",
-  "company": "Outreach",
-  "location": "Hyderabad; India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobs.lever.co/outreach/3280dd18-b1b6-411f-9edd-41c9093acdeb",
-  "date": "2026-12-04T16:12:05+00:00",
-  "dateAdded": "2026-12-04T16:12:05+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/turing/jobs/dockerfile-data-validation-engineer",
   "title": "Dockerfile Data Validation Engineer",
   "company": "Turing",
@@ -6440,17 +6462,6 @@
   "dateAdded": "2026-12-02T03:10:00+00:00"
  },
  {
-  "id": "gh-twilio-8414242",
-  "title": "Technical Support Engineer 2",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
-  "date": "2026-12-02T01:50:39+00:00",
-  "dateAdded": "2026-12-02T01:50:39+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands",
   "title": "Fan Chat Specialist — Creator Subscription Platforms (18+)",
   "company": "VBuzz Marketing",
@@ -6554,17 +6565,6 @@
   "dateAdded": "2026-11-24T12:41:55+00:00"
  },
  {
-  "id": "ab-elevenlabs-277de6ad-3db5-4b96-afb5-cec3d797e788",
-  "title": "Enterprise Account Executive - India",
-  "company": "Elevenlabs",
-  "location": "India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobs.ashbyhq.com/ElevenLabs/277de6ad-3db5-4b96-afb5-cec3d797e788",
-  "date": "2026-11-23T06:21:37+00:00",
-  "dateAdded": "2026-11-23T06:21:37+00:00"
- },
- {
   "id": "gh-togetherai-5302660007",
   "title": "Technical Support Engineer (Inference), India",
   "company": "Togetherai",
@@ -6640,17 +6640,6 @@
   "url": "https://jobs.lever.co/spotify/436046d9-6ac2-4d0f-92ee-a36d957cb566",
   "date": "2026-11-18T17:02:07+00:00",
   "dateAdded": "2026-11-18T17:02:07+00:00"
- },
- {
-  "id": "gh-twilio-8385881",
-  "title": "Staff, Technical Account Manager",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8385881",
-  "date": "2026-11-17T06:37:49+00:00",
-  "dateAdded": "2026-11-17T06:37:49+00:00"
  },
  {
   "id": "ab-elevenlabs-6b5a902d-49ea-4fa9-ab67-d6e88c361695",
@@ -6760,26 +6749,26 @@
   "dateAdded": "2026-11-06T07:39:58+00:00"
  },
  {
-  "id": "gh-twilio-8334053",
+  "id": "gh-twilio-8346263",
   "title": "Phone Number specialist 1",
   "company": "Twilio",
   "location": "Remote - India",
   "category": "Non-Tech",
   "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8334053",
-  "date": "2026-11-05T15:01:06+00:00",
-  "dateAdded": "2026-11-05T15:01:06+00:00"
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8346263",
+  "date": "2026-11-05T15:03:53+00:00",
+  "dateAdded": "2026-11-05T15:03:53+00:00"
  },
  {
-  "id": "gh-gitlab-8926435002",
-  "title": "Senior Ecosystems Sales Manager: Scale, India",
-  "company": "Gitlab",
-  "location": "Remote, India; India",
+  "id": "gh-twilio-8028473",
+  "title": "Technical Support Engineer 2",
+  "company": "Twilio",
+  "location": "Remote - India",
   "category": "Non-Tech",
   "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8926435002",
-  "date": "2026-11-02T22:15:51+00:00",
-  "dateAdded": "2026-11-02T22:15:51+00:00"
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
+  "date": "2026-11-05T14:57:26+00:00",
+  "dateAdded": "2026-11-05T14:57:26+00:00"
  },
  {
   "id": "gh-turing-6218247004",
@@ -6835,17 +6824,6 @@
   "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
   "date": "2026-10-22T15:01:04+00:00",
   "dateAdded": "2026-10-22T15:01:04+00:00"
- },
- {
-  "id": "ab-clickhouse-7cc3bb05-168b-47e3-ad0e-606cf7e64b8b",
-  "title": "Senior Technical Customer Support Engineer - India",
-  "company": "Clickhouse",
-  "location": "India; Bangalore; Delhi",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobs.ashbyhq.com/clickhouse/7cc3bb05-168b-47e3-ad0e-606cf7e64b8b",
-  "date": "2026-10-22T14:36:09+00:00",
-  "dateAdded": "2026-10-22T14:36:09+00:00"
  },
  {
   "id": "gh-bitwarden-8015111003",
@@ -7234,7 +7212,7 @@
  },
  {
   "id": "gh-bitwarden-7896737003",
-  "title": "Sr. SDET",
+  "title": "SDET",
   "company": "Bitwarden",
   "location": "Noida, Delhi NCR; Noida",
   "category": "Tech",
@@ -7286,17 +7264,6 @@
   "url": "https://www.fivetran.com/careers/job?gh_jid=7818294003",
   "date": "2026-08-10T05:14:39+00:00",
   "dateAdded": "2026-08-10T05:14:39+00:00"
- },
- {
-  "id": "ab-ashby-95aecf44-abba-4d06-8fea-7987b6ea9db5",
-  "title": "Manager, Product Support - APAC",
-  "company": "Ashby",
-  "location": "Remote - APAC",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobs.ashbyhq.com/Ashby/95aecf44-abba-4d06-8fea-7987b6ea9db5",
-  "date": "2026-08-07T19:48:36+00:00",
-  "dateAdded": "2026-08-07T19:48:36+00:00"
  },
  {
   "id": "gh-fivetran-7818382003",
@@ -7376,17 +7343,6 @@
   "dateAdded": "2026-07-27T06:19:14+00:00"
  },
  {
-  "id": "gh-turing-6115695004",
-  "title": "Software Engineer",
-  "company": "Turing",
-  "location": "Bengaluru, Karnataka, India; India - Remote",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/turing/jobs/6115695004",
-  "date": "2026-07-15T17:20:07+00:00",
-  "dateAdded": "2026-07-15T17:20:07+00:00"
- },
- {
   "id": "gh-togetherai-5180155007",
   "title": "AI Infrastructure System Engineer",
   "company": "Togetherai",
@@ -7418,17 +7374,6 @@
   "url": "https://jobs.lever.co/netomi/a8cc0d22-25b4-48f4-a6b1-0d1fd37bcc84",
   "date": "2026-07-02T05:38:16+00:00",
   "dateAdded": "2026-07-02T05:38:16+00:00"
- },
- {
-  "id": "gh-twilio-7781659",
-  "title": "Applications Engineer 2",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/7781659",
-  "date": "2026-06-30T05:16:56+00:00",
-  "dateAdded": "2026-06-30T05:16:56+00:00"
  },
  {
   "id": "gh-twilio-8007449",
