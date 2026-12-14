@@ -2197,6 +2197,19 @@
   "dateAdded": "2026-12-11T20:25:43+00:00"
  },
  {
+  "id": "rm-1680495",
+  "title": "Remote Office Assistant",
+  "company": "Coalition Technologies ",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+  "source": "Remotive",
+  "sourceUrl": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+  "date": "2026-12-11T20:18:13+00:00",
+  "dateAdded": "2026-12-11T20:18:13+00:00"
+ },
+ {
   "id": "hm-https://himalayas.app/companies/avam/jobs/human-resources-generalist",
   "title": "Human Resources Generalist",
   "company": "Avam",
@@ -6183,17 +6196,6 @@
   "dateAdded": "2026-12-02T03:10:00+00:00"
  },
  {
-  "id": "gh-twilio-8414242",
-  "title": "Technical Support Engineer 2",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
-  "date": "2026-12-02T01:50:39+00:00",
-  "dateAdded": "2026-12-02T01:50:39+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands",
   "title": "Fan Chat Specialist — Creator Subscription Platforms (18+)",
   "company": "VBuzz Marketing",
@@ -6363,19 +6365,6 @@
   "dateAdded": "2026-11-16T17:22:45+00:00"
  },
  {
-  "id": "rm-2091137",
-  "title": "Senior Data Engineer",
-  "company": "Lemon.io",
-  "location": "LATAM, Europe, USA, Canada, APAC",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
-  "source": "Remotive",
-  "sourceUrl": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
-  "date": "2026-11-11T18:39:59+00:00",
-  "dateAdded": "2026-11-11T18:39:59+00:00"
- },
- {
   "id": "gh-turing-6241507004",
   "title": "Technical Delivery Lead, Emerging",
   "company": "Turing",
@@ -6418,6 +6407,17 @@
   "url": "https://job-boards.greenhouse.io/twilio/jobs/8355804",
   "date": "2026-11-06T07:30:27+00:00",
   "dateAdded": "2026-11-06T07:30:27+00:00"
+ },
+ {
+  "id": "gh-twilio-8028473",
+  "title": "Technical Support Engineer 2",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
+  "date": "2026-11-05T14:57:26+00:00",
+  "dateAdded": "2026-11-05T14:57:26+00:00"
  },
  {
   "id": "gh-turing-6218247004",
