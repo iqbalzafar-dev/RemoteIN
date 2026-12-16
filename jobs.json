@@ -1,5 +1,16 @@
 [
  {
+  "id": "gh-twilio-8486142",
+  "title": "Technical Support Engineer 2",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142",
+  "date": "2026-12-16T10:43:24+00:00",
+  "dateAdded": "2026-12-16T10:43:24+00:00"
+ },
+ {
   "id": "hm-https://himalayas.app/companies/system-six/jobs/enterprise-account-manager-india-work-from-home",
   "title": "Enterprise Account Manager - India (Work from Home)",
   "company": "System Six",
@@ -24,6 +35,17 @@
   "sourceUrl": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
   "date": "2026-12-16T00:47:17+00:00",
   "dateAdded": "2026-12-16T00:47:17+00:00"
+ },
+ {
+  "id": "ab-sardine-5161b671-9f45-4561-9939-a0ac68321796",
+  "title": "Enterprise Business Development Representative - AUS",
+  "company": "Sardine",
+  "location": "Remote - Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobs.ashbyhq.com/sardine/5161b671-9f45-4561-9939-a0ac68321796",
+  "date": "2026-12-15T22:48:15+00:00",
+  "dateAdded": "2026-12-15T22:48:15+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/brevo/jobs/account-executive-ecommerce",
@@ -89,6 +111,17 @@
   "sourceUrl": "https://himalayas.app/companies/envista/jobs/clinical-support-delhi?utm_source=api",
   "date": "2026-12-15T16:39:38+00:00",
   "dateAdded": "2026-12-15T16:39:38+00:00"
+ },
+ {
+  "id": "ab-elevenlabs-6b5a902d-49ea-4fa9-ab67-d6e88c361695",
+  "title": "Deployment Strategist Lead - India",
+  "company": "Elevenlabs",
+  "location": "India",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobs.ashbyhq.com/ElevenLabs/6b5a902d-49ea-4fa9-ab67-d6e88c361695",
+  "date": "2026-12-15T15:52:27+00:00",
+  "dateAdded": "2026-12-15T15:52:27+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/micro1/jobs/family-medicine-physician",
@@ -6264,17 +6297,6 @@
   "dateAdded": "2026-11-24T17:24:14+00:00"
  },
  {
-  "id": "ab-clickhouse-6cc6872b-e397-4225-b12b-1d3159f3d91a",
-  "title": "Senior GTM Recruiter, APJ",
-  "company": "Clickhouse",
-  "location": "Remote - India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobs.ashbyhq.com/clickhouse/6cc6872b-e397-4225-b12b-1d3159f3d91a",
-  "date": "2026-11-24T13:52:45+00:00",
-  "dateAdded": "2026-11-24T13:52:45+00:00"
- },
- {
   "id": "ab-sardine-2524d206-42cb-4202-8d85-59e47c72d704",
   "title": "Software Engineer - Backend",
   "company": "Sardine",
@@ -6341,17 +6363,6 @@
   "dateAdded": "2026-11-18T18:11:29+00:00"
  },
  {
-  "id": "ab-elevenlabs-6b5a902d-49ea-4fa9-ab67-d6e88c361695",
-  "title": "Deployment Strategist Lead - India",
-  "company": "Elevenlabs",
-  "location": "India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobs.ashbyhq.com/ElevenLabs/6b5a902d-49ea-4fa9-ab67-d6e88c361695",
-  "date": "2026-11-16T17:22:45+00:00",
-  "dateAdded": "2026-11-16T17:22:45+00:00"
- },
- {
   "id": "gh-turing-6241507004",
   "title": "Technical Delivery Lead, Emerging",
   "company": "Turing",
@@ -6396,17 +6407,6 @@
   "dateAdded": "2026-11-06T07:30:27+00:00"
  },
  {
-  "id": "gh-twilio-8028473",
-  "title": "Technical Support Engineer 2",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
-  "date": "2026-11-05T14:57:26+00:00",
-  "dateAdded": "2026-11-05T14:57:26+00:00"
- },
- {
   "id": "gh-turing-6218247004",
   "title": "Senior DevOps & Infrastructure Engineer",
   "company": "Turing",
@@ -6443,7 +6443,7 @@
   "id": "gh-airbnb-8312713",
   "title": "Systems Engineer, Tech Foundations (Jira cloud)",
   "company": "Airbnb",
-  "location": "Remote - Bangalore, India; Bangalore, India",
+  "location": "Remote - Bangalore, India; Bangalore, India (Office)",
   "category": "Tech",
   "remoteType": "confirmed",
   "url": "https://careers.airbnb.com/positions/8312713?gh_jid=8312713",
@@ -6548,17 +6548,6 @@
   "url": "https://jobs.ashbyhq.com/sardine/92da1cab-a832-4a34-b8fc-18a5b0a675d9",
   "date": "2026-10-14T17:43:13+00:00",
   "dateAdded": "2026-10-14T17:43:13+00:00"
- },
- {
-  "id": "gh-bitwarden-8005324003",
-  "title": "Staff Software Engineer (Provider/Business Unit Portals)",
-  "company": "Bitwarden",
-  "location": "Noida, Delhi NCR; Noida",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://bitwarden.com/careers/8005324003/?gh_jid=8005324003",
-  "date": "2026-10-12T13:57:02+00:00",
-  "dateAdded": "2026-10-12T13:57:02+00:00"
  },
  {
   "id": "gh-twilio-8258593",
@@ -6672,7 +6661,7 @@
  },
  {
   "id": "gh-bitwarden-8002606003",
-  "title": "Lead Software Engineer - (Web Platform)",
+  "title": "Staff Software Engineer",
   "company": "Bitwarden",
   "location": "Noida",
   "category": "Tech",
@@ -6713,28 +6702,6 @@
   "url": "https://jobs.ashbyhq.com/clickhouse/a68db3e5-0ec3-472a-8597-8586f40d43a5",
   "date": "2026-09-09T14:37:33+00:00",
   "dateAdded": "2026-09-09T14:37:33+00:00"
- },
- {
-  "id": "gh-fastly-8184616",
-  "title": "Strategic Sales Account Manager",
-  "company": "Fastly",
-  "location": "Mumbai, India; Pune, India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8184616",
-  "date": "2026-09-08T12:45:26+00:00",
-  "dateAdded": "2026-09-08T12:45:26+00:00"
- },
- {
-  "id": "gh-bitwarden-7872214003",
-  "title": "Software Engineer (Secrets Manager )",
-  "company": "Bitwarden",
-  "location": "Noida, Delhi NCR; Noida",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://bitwarden.com/careers/7872214003/?gh_jid=7872214003",
-  "date": "2026-09-07T06:08:48+00:00",
-  "dateAdded": "2026-09-07T06:08:48+00:00"
  },
  {
   "id": "ab-clickhouse-c832d609-ec6c-4f0f-8808-269e804846b6",
@@ -6792,17 +6759,6 @@
   "dateAdded": "2026-08-24T01:40:09+00:00"
  },
  {
-  "id": "gh-buildkite-5399250008",
-  "title": "Staff Engineer - DevX",
-  "company": "Buildkite",
-  "location": "Remote - Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/buildkite/jobs/5399250008",
-  "date": "2026-08-24T00:40:00+00:00",
-  "dateAdded": "2026-08-24T00:40:00+00:00"
- },
- {
   "id": "ab-elevenlabs-e2bc0a9f-15b5-49a1-a796-2dc9b2f5b7ac",
   "title": "Offline Media Buyer",
   "company": "Elevenlabs",
@@ -6814,19 +6770,8 @@
   "dateAdded": "2026-08-20T08:59:17+00:00"
  },
  {
-  "id": "gh-bitwarden-7896465003",
-  "title": "Senior Software Engineer - Rust",
-  "company": "Bitwarden",
-  "location": "Noida, Delhi NCR; Noida",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://bitwarden.com/careers/7896465003/?gh_jid=7896465003",
-  "date": "2026-08-18T22:46:00+00:00",
-  "dateAdded": "2026-08-18T22:46:00+00:00"
- },
- {
   "id": "gh-bitwarden-7872037003",
-  "title": "Lead Software Engineer (Secrets Manager & AI Identity)",
+  "title": "Staff Software Engineer (Secrets Manager)",
   "company": "Bitwarden",
   "location": "Noida",
   "category": "Tech",
@@ -6935,17 +6880,6 @@
   "dateAdded": "2026-07-02T05:38:16+00:00"
  },
  {
-  "id": "gh-twilio-8007449",
-  "title": "Senior/Staff Applied Research Software Engineer",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8007449",
-  "date": "2026-06-16T13:01:03+00:00",
-  "dateAdded": "2026-06-16T13:01:03+00:00"
- },
- {
   "id": "gh-twilio-7966928",
   "title": "Tech Lead /Sr. Principal Engineer (L6)",
   "company": "Twilio",
@@ -7002,7 +6936,7 @@
  },
  {
   "id": "ab-clickhouse-c3a55a5b-479c-409c-b5c5-8e0eec6b25f2",
-  "title": "Senior Consulting Engineer - India",
+  "title": "Senior Forward-Deployed Engineer - India",
   "company": "Clickhouse",
   "location": "India",
   "category": "Tech",
