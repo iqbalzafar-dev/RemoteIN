@@ -1,5 +1,460 @@
 [
  {
+  "id": "hm-https://himalayas.app/companies/system-six/jobs/enterprise-account-manager-india-work-from-home",
+  "title": "Enterprise Account Manager - India (Work from Home)",
+  "company": "System Six",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/system-six/jobs/enterprise-account-manager-india-work-from-home?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/system-six/jobs/enterprise-account-manager-india-work-from-home?utm_source=api",
+  "date": "2026-12-16T03:14:09+00:00",
+  "dateAdded": "2026-12-16T03:14:09+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global",
+  "title": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
+  "company": "Motu Novu LLC",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
+  "date": "2026-12-16T00:47:17+00:00",
+  "dateAdded": "2026-12-16T00:47:17+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/brevo/jobs/account-executive-ecommerce",
+  "title": "Account Executive - Ecommerce",
+  "company": "Brevo",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/brevo/jobs/account-executive-ecommerce?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/brevo/jobs/account-executive-ecommerce?utm_source=api",
+  "date": "2026-12-15T19:27:07+00:00",
+  "dateAdded": "2026-12-15T19:27:07+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/ge-vernova/jobs/finance-system-initiatives-lead",
+  "title": "Finance System Initiatives Lead",
+  "company": "GE Vernova",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/ge-vernova/jobs/finance-system-initiatives-lead?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/ge-vernova/jobs/finance-system-initiatives-lead?utm_source=api",
+  "date": "2026-12-15T19:17:47+00:00",
+  "dateAdded": "2026-12-15T19:17:47+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/databricks/jobs/manager-senior-manager-forward-deployed-engineering",
+  "title": "Manager/Senior Manager, Forward Deployed Engineering",
+  "company": "Databricks",
+  "location": "Worldwide",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/databricks/jobs/manager-senior-manager-forward-deployed-engineering?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/databricks/jobs/manager-senior-manager-forward-deployed-engineering?utm_source=api",
+  "date": "2026-12-15T19:04:28+00:00",
+  "dateAdded": "2026-12-15T19:04:28+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/path/jobs/data-analytics-ai-intern-monitoring-evaluation",
+  "title": "Data Analytics & AI Intern (Monitoring & Evaluation)",
+  "company": "PATH",
+  "location": "Worldwide",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/path/jobs/data-analytics-ai-intern-monitoring-evaluation?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/path/jobs/data-analytics-ai-intern-monitoring-evaluation?utm_source=api",
+  "date": "2026-12-15T18:00:36+00:00",
+  "dateAdded": "2026-12-15T18:00:36+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/envista/jobs/clinical-support-delhi",
+  "title": "Clinical Support - Delhi",
+  "company": "Envista",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/envista/jobs/clinical-support-delhi?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/envista/jobs/clinical-support-delhi?utm_source=api",
+  "date": "2026-12-15T16:39:38+00:00",
+  "dateAdded": "2026-12-15T16:39:38+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/micro1/jobs/family-medicine-physician",
+  "title": "Family Medicine Physician",
+  "company": "micro1",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/micro1/jobs/family-medicine-physician?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/micro1/jobs/family-medicine-physician?utm_source=api",
+  "date": "2026-12-15T13:00:06+00:00",
+  "dateAdded": "2026-12-15T13:00:06+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-gujarati-english",
+  "title": "Bilingual Project Contributor (Gujarati / English)",
+  "company": "Productive Playhouse",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-gujarati-english?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-gujarati-english?utm_source=api",
+  "date": "2026-12-15T10:20:00+00:00",
+  "dateAdded": "2026-12-15T10:20:00+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/welocalize/jobs/english-maps-trainer-india",
+  "title": "English Maps Trainer(India)",
+  "company": "Welocalize",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/welocalize/jobs/english-maps-trainer-india?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/welocalize/jobs/english-maps-trainer-india?utm_source=api",
+  "date": "2026-12-15T09:29:53+00:00",
+  "dateAdded": "2026-12-15T09:29:53+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-malayalam-english",
+  "title": "Bilingual Project Contributor (Malayalam / English)",
+  "company": "Productive Playhouse",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-malayalam-english?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-malayalam-english?utm_source=api",
+  "date": "2026-12-15T08:35:27+00:00",
+  "dateAdded": "2026-12-15T08:35:27+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/arkscale-ventures/jobs/your-own-truck-dispatch-desk-monthly-allowance-from-day-one-profit-share",
+  "title": "Your own truck dispatch desk: monthly allowance from day one + profit share",
+  "company": "Arkscale Ventures",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/your-own-truck-dispatch-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/arkscale-ventures/jobs/your-own-truck-dispatch-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
+  "date": "2026-12-15T08:32:59+00:00",
+  "dateAdded": "2026-12-15T08:32:59+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/arkscale-ventures/jobs/your-own-outsourced-finance-desk-monthly-allowance-from-day-one-profit-share",
+  "title": "Your own outsourced finance desk: monthly allowance from day one + profit share",
+  "company": "Arkscale Ventures",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/your-own-outsourced-finance-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/arkscale-ventures/jobs/your-own-outsourced-finance-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
+  "date": "2026-12-15T08:31:45+00:00",
+  "dateAdded": "2026-12-15T08:31:45+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/arkscale-ventures/jobs/start-your-own-recruitment-desk-monthly-allowance-from-day-one-profit-share",
+  "title": "Start your own recruitment desk: monthly allowance from day one + profit share",
+  "company": "Arkscale Ventures",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/start-your-own-recruitment-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/arkscale-ventures/jobs/start-your-own-recruitment-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
+  "date": "2026-12-15T08:30:31+00:00",
+  "dateAdded": "2026-12-15T08:30:31+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-sales-win-cold-email-lead-generation-clients",
+  "title": "Remote B2B Sales: Win Cold Email Lead Generation Clients",
+  "company": "Arkscale Ventures",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-sales-win-cold-email-lead-generation-clients?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-sales-win-cold-email-lead-generation-clients?utm_source=api",
+  "date": "2026-12-15T08:29:06+00:00",
+  "dateAdded": "2026-12-15T08:29:06+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share",
+  "title": "Launch your own AI product: monthly allowance from day one + profit share",
+  "company": "Arkscale Ventures",
+  "location": "Worldwide",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
+  "date": "2026-12-15T08:26:40+00:00",
+  "dateAdded": "2026-12-15T08:26:40+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-medical-credentialing-desk-monthly-allowance-profit-share",
+  "title": "Launch your own medical credentialing desk: monthly allowance + profit share",
+  "company": "Arkscale Ventures",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-medical-credentialing-desk-monthly-allowance-profit-share?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-medical-credentialing-desk-monthly-allowance-profit-share?utm_source=api",
+  "date": "2026-12-15T08:23:11+00:00",
+  "dateAdded": "2026-12-15T08:23:11+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-marathi-english",
+  "title": "Bilingual Project Contributor (Marathi / English)",
+  "company": "Productive Playhouse",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-marathi-english?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-marathi-english?utm_source=api",
+  "date": "2026-12-15T05:38:06+00:00",
+  "dateAdded": "2026-12-15T05:38:06+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/productive-playhouse/jobs/telugu-language-project-contributor",
+  "title": "Telugu Language Project Contributor",
+  "company": "Productive Playhouse",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/telugu-language-project-contributor?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/productive-playhouse/jobs/telugu-language-project-contributor?utm_source=api",
+  "date": "2026-12-15T03:09:34+00:00",
+  "dateAdded": "2026-12-15T03:09:34+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/csg/jobs/software-development-engineer-i-2",
+  "title": "Software Development Engineer I-2",
+  "company": "CSG",
+  "location": "Worldwide",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/csg/jobs/software-development-engineer-i-2?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/csg/jobs/software-development-engineer-i-2?utm_source=api",
+  "date": "2026-12-15T02:28:25+00:00",
+  "dateAdded": "2026-12-15T02:28:25+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-kannada-english",
+  "title": "Bilingual Project Contributor (Kannada / English)",
+  "company": "Productive Playhouse",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-kannada-english?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-kannada-english?utm_source=api",
+  "date": "2026-12-15T02:26:23+00:00",
+  "dateAdded": "2026-12-15T02:26:23+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/productive-playhouse/jobs/kannada-language-project-contributor",
+  "title": "Kannada Language Project Contributor",
+  "company": "Productive Playhouse",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/kannada-language-project-contributor?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/productive-playhouse/jobs/kannada-language-project-contributor?utm_source=api",
+  "date": "2026-12-15T02:04:01+00:00",
+  "dateAdded": "2026-12-15T02:04:01+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/welocalize/jobs/bengali-ads-quality-rater",
+  "title": "Bengali Ads Quality Rater",
+  "company": "Welocalize",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/welocalize/jobs/bengali-ads-quality-rater?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/welocalize/jobs/bengali-ads-quality-rater?utm_source=api",
+  "date": "2026-12-15T01:48:55+00:00",
+  "dateAdded": "2026-12-15T01:48:55+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/welocalize/jobs/urdu-ads-quality-rater-5140711569",
+  "title": "Urdu Ads Quality Rater",
+  "company": "Welocalize",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/welocalize/jobs/urdu-ads-quality-rater-5140711569?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/welocalize/jobs/urdu-ads-quality-rater-5140711569?utm_source=api",
+  "date": "2026-12-15T01:48:09+00:00",
+  "dateAdded": "2026-12-15T01:48:09+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/kittyspout/jobs/ai-ugc-ad-editor-dtc",
+  "title": "AI UGC Ad Editor - DTC",
+  "company": "KittySpout",
+  "location": "Worldwide",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/kittyspout/jobs/ai-ugc-ad-editor-dtc?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/kittyspout/jobs/ai-ugc-ad-editor-dtc?utm_source=api",
+  "date": "2026-12-14T23:23:13+00:00",
+  "dateAdded": "2026-12-14T23:23:13+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/bolt-farm-treehouse/jobs/short-form-content-editor-remote-worldwide",
+  "title": "Short-Form Content Editor (Remote, Worldwide)",
+  "company": "BOLT FARM TREEHOUSE",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/bolt-farm-treehouse/jobs/short-form-content-editor-remote-worldwide?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/bolt-farm-treehouse/jobs/short-form-content-editor-remote-worldwide?utm_source=api",
+  "date": "2026-12-14T22:04:56+00:00",
+  "dateAdded": "2026-12-14T22:04:56+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/kittyspout/jobs/ai-first-direct-response-video-editor",
+  "title": "AI-First Direct Response Video Editor",
+  "company": "KittySpout",
+  "location": "Worldwide",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/kittyspout/jobs/ai-first-direct-response-video-editor?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/kittyspout/jobs/ai-first-direct-response-video-editor?utm_source=api",
+  "date": "2026-12-14T21:33:23+00:00",
+  "dateAdded": "2026-12-14T21:33:23+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/productive-playhouse/jobs/malayalam-language-project-contributor",
+  "title": "Malayalam Language Project Contributor",
+  "company": "Productive Playhouse",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/malayalam-language-project-contributor?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/productive-playhouse/jobs/malayalam-language-project-contributor?utm_source=api",
+  "date": "2026-12-14T20:51:58+00:00",
+  "dateAdded": "2026-12-14T20:51:58+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/ai-engineer",
+  "title": "AI Engineer",
+  "company": "Synthlane Technologies Private Limited",
+  "location": "Worldwide",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/ai-engineer?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/ai-engineer?utm_source=api",
+  "date": "2026-12-14T20:21:19+00:00",
+  "dateAdded": "2026-12-14T20:21:19+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/porch-group/jobs/compensation-analyst-5652402822",
+  "title": "Compensation Analyst",
+  "company": "Porch Group",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/porch-group/jobs/compensation-analyst-5652402822?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/porch-group/jobs/compensation-analyst-5652402822?utm_source=api",
+  "date": "2026-12-14T20:11:34+00:00",
+  "dateAdded": "2026-12-14T20:11:34+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/kittyspout/jobs/generative-ai-video-ad-editor",
+  "title": "Generative AI Video Ad Editor",
+  "company": "KittySpout",
+  "location": "Worldwide",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/kittyspout/jobs/generative-ai-video-ad-editor?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/kittyspout/jobs/generative-ai-video-ad-editor?utm_source=api",
+  "date": "2026-12-14T19:01:55+00:00",
+  "dateAdded": "2026-12-14T19:01:55+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/productive-playhouse/jobs/marathi-language-project-contributor",
+  "title": "Marathi Language Project Contributor",
+  "company": "Productive Playhouse",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/marathi-language-project-contributor?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/productive-playhouse/jobs/marathi-language-project-contributor?utm_source=api",
+  "date": "2026-12-14T17:29:22+00:00",
+  "dateAdded": "2026-12-14T17:29:22+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/productive-playhouse/jobs/gujarati-language-project-contributor",
+  "title": "Gujarati Language Project Contributor",
+  "company": "Productive Playhouse",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/gujarati-language-project-contributor?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/productive-playhouse/jobs/gujarati-language-project-contributor?utm_source=api",
+  "date": "2026-12-14T17:08:58+00:00",
+  "dateAdded": "2026-12-14T17:08:58+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/atlassian/jobs/principal-analyst-sales-operations-apac",
+  "title": "Principal Analyst, Sales Operations - APAC",
+  "company": "Atlassian",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/atlassian/jobs/principal-analyst-sales-operations-apac?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/atlassian/jobs/principal-analyst-sales-operations-apac?utm_source=api",
+  "date": "2026-12-14T16:49:15+00:00",
+  "dateAdded": "2026-12-14T16:49:15+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/senior-infrastructure-engineer-platform-and-scale",
+  "title": "Senior Infrastructure Engineer - Platform and Scale",
+  "company": "Benchmark Construction Technology Corp",
+  "location": "Worldwide",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/senior-infrastructure-engineer-platform-and-scale?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/senior-infrastructure-engineer-platform-and-scale?utm_source=api",
+  "date": "2026-12-14T15:42:29+00:00",
+  "dateAdded": "2026-12-14T15:42:29+00:00"
+ },
+ {
   "id": "hm-https://himalayas.app/companies/ness-usa-inc/jobs/scrum-master",
   "title": "Scrum Master",
   "company": "Ness USA, Inc.",
@@ -11,6 +466,32 @@
   "sourceUrl": "https://himalayas.app/companies/ness-usa-inc/jobs/scrum-master?utm_source=api",
   "date": "2026-12-14T15:29:19+00:00",
   "dateAdded": "2026-12-14T15:29:19+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/jjt-consulting-group/jobs/sales-admin-credit-funding-lead-qualification",
+  "title": "Sales Admin – Credit & Funding Lead Qualification",
+  "company": "JJT Consulting Group",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/jjt-consulting-group/jobs/sales-admin-credit-funding-lead-qualification?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/jjt-consulting-group/jobs/sales-admin-credit-funding-lead-qualification?utm_source=api",
+  "date": "2026-12-14T15:11:01+00:00",
+  "dateAdded": "2026-12-14T15:11:01+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-telugu-english",
+  "title": "Bilingual Project Contributor (Telugu / English)",
+  "company": "Productive Playhouse",
+  "location": "Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-telugu-english?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-telugu-english?utm_source=api",
+  "date": "2026-12-14T14:27:12+00:00",
+  "dateAdded": "2026-12-14T14:27:12+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/danaher/jobs/marketing-automation-lead",
@@ -26,19 +507,6 @@
   "dateAdded": "2026-12-14T13:50:14+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-sales-win-cold-email-lead-generation-clients",
-  "title": "Remote B2B Sales: Win Cold Email Lead Generation Clients",
-  "company": "Arkscale Ventures",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-sales-win-cold-email-lead-generation-clients?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-sales-win-cold-email-lead-generation-clients?utm_source=api",
-  "date": "2026-12-14T13:24:56+00:00",
-  "dateAdded": "2026-12-14T13:24:56+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/lifehikes/jobs/coach-worldwide",
   "title": "Coach- Worldwide",
   "company": "LifeHikes",
@@ -52,45 +520,6 @@
   "dateAdded": "2026-12-14T13:05:39+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/micro1/jobs/video-data-collector-insta360-x5-or-x6-series",
-  "title": "Video Data Collector (Insta360 X5 or X6 series)",
-  "company": "micro1",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/micro1/jobs/video-data-collector-insta360-x5-or-x6-series?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/micro1/jobs/video-data-collector-insta360-x5-or-x6-series?utm_source=api",
-  "date": "2026-12-14T13:00:11+00:00",
-  "dateAdded": "2026-12-14T13:00:11+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences",
-  "title": "AI Trainer (Physical Sciences)",
-  "company": "micro1",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
-  "date": "2026-12-14T13:00:10+00:00",
-  "dateAdded": "2026-12-14T13:00:10+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering",
-  "title": "AI Trainer (ML Engineering)",
-  "company": "micro1",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
-  "date": "2026-12-14T13:00:10+00:00",
-  "dateAdded": "2026-12-14T13:00:10+00:00"
- },
- {
   "id": "gh-databricks-8741936002",
   "title": "Manager/Senior Manager, Forward Deployed Engineering",
   "company": "Databricks",
@@ -100,19 +529,6 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002",
   "date": "2026-12-14T11:01:16+00:00",
   "dateAdded": "2026-12-14T11:01:16+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/pfizer/jobs/manager-medical-communications-and-content-solutions-mccs-oncology",
-  "title": "Manager - Medical Communications and Content Solutions (MCCS), Oncology",
-  "company": "Pfizer",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/pfizer/jobs/manager-medical-communications-and-content-solutions-mccs-oncology?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/pfizer/jobs/manager-medical-communications-and-content-solutions-mccs-oncology?utm_source=api",
-  "date": "2026-12-14T10:25:29+00:00",
-  "dateAdded": "2026-12-14T10:25:29+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/vertex-inc/jobs/senior-tax-processing-specialist",
@@ -139,19 +555,6 @@
   "sourceUrl": "https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/ui-ux-designer?utm_source=api",
   "date": "2026-12-14T08:32:43+00:00",
   "dateAdded": "2026-12-14T08:32:43+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/labcorp/jobs/software-development-engineer-iii-9786063260",
-  "title": "Software Development Engineer III",
-  "company": "Labcorp",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/labcorp/jobs/software-development-engineer-iii-9786063260?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/labcorp/jobs/software-development-engineer-iii-9786063260?utm_source=api",
-  "date": "2026-12-14T07:47:19+00:00",
-  "dateAdded": "2026-12-14T07:47:19+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/vertex-inc/jobs/tax-processing-specialist",
@@ -193,45 +596,6 @@
   "dateAdded": "2026-12-14T06:30:29+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/nagarro/jobs/senior-engineer",
-  "title": "Senior Engineer",
-  "company": "Nagarro",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/nagarro/jobs/senior-engineer?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/nagarro/jobs/senior-engineer?utm_source=api",
-  "date": "2026-12-14T06:28:25+00:00",
-  "dateAdded": "2026-12-14T06:28:25+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/firework/jobs/account-executive",
-  "title": "Account Executive",
-  "company": "Firework",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/firework/jobs/account-executive?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/firework/jobs/account-executive?utm_source=api",
-  "date": "2026-12-14T05:39:52+00:00",
-  "dateAdded": "2026-12-14T05:39:52+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/koru-ux-design-llp/jobs/sr-ui-ux-designer-des-2-082026",
-  "title": "Sr. UI/UX Designer (DES-2-082026)",
-  "company": "Koru UX Design LLP",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/koru-ux-design-llp/jobs/sr-ui-ux-designer-des-2-082026?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/koru-ux-design-llp/jobs/sr-ui-ux-designer-des-2-082026?utm_source=api",
-  "date": "2026-12-14T05:28:48+00:00",
-  "dateAdded": "2026-12-14T05:28:48+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/worldwide-clinical-trials/jobs/transparency-and-disclosure-specialist-serbia-india",
   "title": "Transparency and Disclosure Specialist (Serbia/India)",
   "company": "Worldwide Clinical Trials",
@@ -245,32 +609,6 @@
   "dateAdded": "2026-12-14T05:23:15+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/micro1/jobs/gravador-a-de-videos-com-smartphone-2611831019",
-  "title": "Gravador(a) de Vídeos com Smartphone",
-  "company": "micro1",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/micro1/jobs/gravador-a-de-videos-com-smartphone-2611831019?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/micro1/jobs/gravador-a-de-videos-com-smartphone-2611831019?utm_source=api",
-  "date": "2026-12-14T05:00:34+00:00",
-  "dateAdded": "2026-12-14T05:00:34+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/startale/jobs/senior-frontend-engineer",
-  "title": "Senior Frontend Engineer",
-  "company": "Startale",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/startale/jobs/senior-frontend-engineer?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/startale/jobs/senior-frontend-engineer?utm_source=api",
-  "date": "2026-12-14T04:55:10+00:00",
-  "dateAdded": "2026-12-14T04:55:10+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/vertex-inc/jobs/manager-tax-processing",
   "title": "Manager - Tax Processing",
   "company": "Vertex Inc.",
@@ -282,19 +620,6 @@
   "sourceUrl": "https://himalayas.app/companies/vertex-inc/jobs/manager-tax-processing?utm_source=api",
   "date": "2026-12-14T03:07:52+00:00",
   "dateAdded": "2026-12-14T03:07:52+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/proofpoint/jobs/backend-golang-developer",
-  "title": "Backend Golang Developer",
-  "company": "Proofpoint",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/proofpoint/jobs/backend-golang-developer?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/proofpoint/jobs/backend-golang-developer?utm_source=api",
-  "date": "2026-12-14T01:29:19+00:00",
-  "dateAdded": "2026-12-14T01:29:19+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/browserstack/jobs/account-manager-commercial-sales",
@@ -323,19 +648,6 @@
   "dateAdded": "2026-12-13T21:58:24+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share",
-  "title": "Launch your own AI product: monthly allowance from day one + profit share",
-  "company": "Arkscale Ventures",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
-  "date": "2026-12-13T21:58:23+00:00",
-  "dateAdded": "2026-12-13T21:58:23+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/xad-technologies/jobs/ux-ui-designer-digital-payments-wallet-fintech",
   "title": "UX/UI Designer – Digital Payments Wallet / Fintech",
   "company": "XAD Technologies",
@@ -360,19 +672,6 @@
   "sourceUrl": "https://himalayas.app/companies/velocix-solutions-usa-inc/jobs/software-developers-testers?utm_source=api",
   "date": "2026-12-13T19:15:14+00:00",
   "dateAdded": "2026-12-13T19:15:14+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/red-hat/jobs/associate-partner-acceleration-lead",
-  "title": "Associate Partner Acceleration Lead",
-  "company": "Red Hat",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/red-hat/jobs/associate-partner-acceleration-lead?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/red-hat/jobs/associate-partner-acceleration-lead?utm_source=api",
-  "date": "2026-12-13T16:46:10+00:00",
-  "dateAdded": "2026-12-13T16:46:10+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/cruciallogics/jobs/security-architect-senior-consultant",
@@ -505,19 +804,6 @@
   "dateAdded": "2026-12-13T10:21:36+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/arkscale-ventures/jobs/your-own-outsourced-finance-desk-monthly-allowance-from-day-one-profit-share",
-  "title": "Your own outsourced finance desk: monthly allowance from day one + profit share",
-  "company": "Arkscale Ventures",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/your-own-outsourced-finance-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/arkscale-ventures/jobs/your-own-outsourced-finance-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
-  "date": "2026-12-13T09:32:14+00:00",
-  "dateAdded": "2026-12-13T09:32:14+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/revvity/jobs/vmware-system-engineer",
   "title": "VMware System Engineer",
   "company": "Revvity",
@@ -529,19 +815,6 @@
   "sourceUrl": "https://himalayas.app/companies/revvity/jobs/vmware-system-engineer?utm_source=api",
   "date": "2026-12-13T08:32:17+00:00",
   "dateAdded": "2026-12-13T08:32:17+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/evs-inc/jobs/ai-solutions-engineer",
-  "title": "AI Solutions Engineer",
-  "company": "EVS, Inc.",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/evs-inc/jobs/ai-solutions-engineer?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/evs-inc/jobs/ai-solutions-engineer?utm_source=api",
-  "date": "2026-12-13T08:11:22+00:00",
-  "dateAdded": "2026-12-13T08:11:22+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/endava/jobs/sap-process-analyst-make-pom",
@@ -620,19 +893,6 @@
   "sourceUrl": "https://himalayas.app/companies/softtek/jobs/prod-func-cons-sap-finance-control-ma?utm_source=api",
   "date": "2026-12-13T05:04:17+00:00",
   "dateAdded": "2026-12-13T05:04:17+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/datavail/jobs/principal-consultant-8540013599",
-  "title": "Principal Consultant",
-  "company": "Datavail",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/datavail/jobs/principal-consultant-8540013599?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/datavail/jobs/principal-consultant-8540013599?utm_source=api",
-  "date": "2026-12-13T05:01:53+00:00",
-  "dateAdded": "2026-12-13T05:01:53+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/betsol/jobs/cybersecurity-engineer",
@@ -815,19 +1075,6 @@
   "sourceUrl": "https://himalayas.app/companies/bsi/jobs/regional-employee-relations-lead-apac?utm_source=api",
   "date": "2026-12-12T23:08:59+00:00",
   "dateAdded": "2026-12-12T23:08:59+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/ocrolus/jobs/senior-implementation-specialist",
-  "title": "Senior Implementation Specialist",
-  "company": "Ocrolus",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/ocrolus/jobs/senior-implementation-specialist?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/ocrolus/jobs/senior-implementation-specialist?utm_source=api",
-  "date": "2026-12-12T22:29:35+00:00",
-  "dateAdded": "2026-12-12T22:29:35+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/mondelez-international/jobs/data-scientist-3865983620",
@@ -1077,19 +1324,6 @@
   "dateAdded": "2026-12-12T16:36:13+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/customertimes/jobs/jr-235713-node-js-developer-middle",
-  "title": "JR-235713 Node.js Developer Middle",
-  "company": "Customertimes",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/customertimes/jobs/jr-235713-node-js-developer-middle?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/customertimes/jobs/jr-235713-node-js-developer-middle?utm_source=api",
-  "date": "2026-12-12T16:06:05+00:00",
-  "dateAdded": "2026-12-12T16:06:05+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/jeeves/jobs/contract-recruiter-engineering-3-6-month-engagement-immediate-start",
   "title": "Contract Recruiter, Engineering (3–6 month engagement · Immediate start)",
   "company": "Jeeves",
@@ -1205,19 +1439,6 @@
   "sourceUrl": "https://himalayas.app/companies/syneos-health-india-private-limited/jobs/medical-writer-ii-project-program-coordinator?utm_source=api",
   "date": "2026-12-12T14:15:11+00:00",
   "dateAdded": "2026-12-12T14:15:11+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/syneos-health-india-private-limited/jobs/clinical-data-associate-ii-iii",
-  "title": "Clinical Data Associate II / III",
-  "company": "Syneos Health India Private Limited",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/syneos-health-india-private-limited/jobs/clinical-data-associate-ii-iii?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/syneos-health-india-private-limited/jobs/clinical-data-associate-ii-iii?utm_source=api",
-  "date": "2026-12-12T14:12:15+00:00",
-  "dateAdded": "2026-12-12T14:12:15+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/alvotech/jobs/senior-specialist-f-f-msat",
@@ -1688,19 +1909,6 @@
   "dateAdded": "2026-12-12T05:38:59+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/porch-group/jobs/sales-trainer",
-  "title": "Sales Trainer",
-  "company": "Porch Group",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/porch-group/jobs/sales-trainer?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/porch-group/jobs/sales-trainer?utm_source=api",
-  "date": "2026-12-12T05:04:08+00:00",
-  "dateAdded": "2026-12-12T05:04:08+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/tjx/jobs/staff-engineer",
   "title": "Staff Engineer",
   "company": "TJX",
@@ -1777,19 +1985,6 @@
   "sourceUrl": "https://himalayas.app/companies/parexel/jobs/regulatory-affair-associate-biologics-annual-reports-renewals?utm_source=api",
   "date": "2026-12-12T03:33:28+00:00",
   "dateAdded": "2026-12-12T03:33:28+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/safetywing/jobs/partnerships-inbound-specialist",
-  "title": "Partnerships Inbound Specialist",
-  "company": "SafetyWing",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/safetywing/jobs/partnerships-inbound-specialist?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/safetywing/jobs/partnerships-inbound-specialist?utm_source=api",
-  "date": "2026-12-12T03:30:40+00:00",
-  "dateAdded": "2026-12-12T03:30:40+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/description-ciklum/jobs/senior-javascript-engineer",
@@ -1974,19 +2169,6 @@
   "dateAdded": "2026-12-11T22:47:16+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/safetywing/jobs/marketing-copywriter",
-  "title": "Marketing Copywriter",
-  "company": "SafetyWing",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/safetywing/jobs/marketing-copywriter?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/safetywing/jobs/marketing-copywriter?utm_source=api",
-  "date": "2026-12-11T21:47:59+00:00",
-  "dateAdded": "2026-12-11T21:47:59+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/csg/jobs/database-administrator-lead",
   "title": "Database Administrator Lead",
   "company": "CSG",
@@ -2141,19 +2323,6 @@
   "sourceUrl": "https://himalayas.app/companies/harris/jobs/sr-operations-consultant?utm_source=api",
   "date": "2026-12-11T19:08:49+00:00",
   "dateAdded": "2026-12-11T19:08:49+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/brainwonders/jobs/telecaller-school-admissions",
-  "title": "Telecaller (School Admissions)",
-  "company": "Brainwonders",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/brainwonders/jobs/telecaller-school-admissions?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/brainwonders/jobs/telecaller-school-admissions?utm_source=api",
-  "date": "2026-12-11T18:37:43+00:00",
-  "dateAdded": "2026-12-11T18:37:43+00:00"
  },
  {
   "id": "ab-elevenlabs-1758cdcf-d7d4-4cfe-83d0-a4cc7b31490e",
@@ -2401,19 +2570,6 @@
   "dateAdded": "2026-12-11T13:14:58+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/pairsoft/jobs/qa-automation-engineer",
-  "title": "QA Automation Engineer",
-  "company": "PairSoft",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/pairsoft/jobs/qa-automation-engineer?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/pairsoft/jobs/qa-automation-engineer?utm_source=api",
-  "date": "2026-12-11T13:11:03+00:00",
-  "dateAdded": "2026-12-11T13:11:03+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/teladoc-health/jobs/salesforce-developer-ii",
   "title": "Salesforce Developer II",
   "company": "Teladoc Health",
@@ -2425,19 +2581,6 @@
   "sourceUrl": "https://himalayas.app/companies/teladoc-health/jobs/salesforce-developer-ii?utm_source=api",
   "date": "2026-12-11T12:56:48+00:00",
   "dateAdded": "2026-12-11T12:56:48+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/labcorp/jobs/lead-test-automation-engineer",
-  "title": "Lead Test Automation Engineer",
-  "company": "Labcorp",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/labcorp/jobs/lead-test-automation-engineer?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/labcorp/jobs/lead-test-automation-engineer?utm_source=api",
-  "date": "2026-12-11T12:36:43+00:00",
-  "dateAdded": "2026-12-11T12:36:43+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/remote-people/jobs/mobile-engineer-apac",
@@ -2466,19 +2609,6 @@
   "dateAdded": "2026-12-11T11:44:45+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/gigmos/jobs/technical-lead-microsoft-365",
-  "title": "Technical Lead - Microsoft 365",
-  "company": "Gigmos",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/gigmos/jobs/technical-lead-microsoft-365?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/gigmos/jobs/technical-lead-microsoft-365?utm_source=api",
-  "date": "2026-12-11T11:27:31+00:00",
-  "dateAdded": "2026-12-11T11:27:31+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/strada/jobs/sap-french-py-consultant",
   "title": "SAP French PY Consultant",
   "company": "Strada",
@@ -2501,19 +2631,6 @@
   "url": "https://boards.greenhouse.io/cloudflare/jobs/8436667?gh_jid=8436667",
   "date": "2026-12-11T08:26:15+00:00",
   "dateAdded": "2026-12-11T08:26:15+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/walmart-com/jobs/ind-senior-resolution-coordinator-contact-center",
-  "title": "(IND) SENIOR RESOLUTION COORDINATOR, CONTACT CENTER",
-  "company": "Walmart - Internal",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/walmart-com/jobs/ind-senior-resolution-coordinator-contact-center?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/walmart-com/jobs/ind-senior-resolution-coordinator-contact-center?utm_source=api",
-  "date": "2026-12-11T08:06:38+00:00",
-  "dateAdded": "2026-12-11T08:06:38+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/volga-partners/jobs/tamil-english-india-cultural-prompt-editor-freelance-remote",
@@ -2761,19 +2878,6 @@
   "dateAdded": "2026-12-10T23:18:13+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/arkscale-ventures/jobs/start-your-own-recruitment-desk-monthly-allowance-from-day-one-profit-share",
-  "title": "Start your own recruitment desk: monthly allowance from day one + profit share",
-  "company": "Arkscale Ventures",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/arkscale-ventures/jobs/start-your-own-recruitment-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/arkscale-ventures/jobs/start-your-own-recruitment-desk-monthly-allowance-from-day-one-profit-share?utm_source=api",
-  "date": "2026-12-10T23:18:13+00:00",
-  "dateAdded": "2026-12-10T23:18:13+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/keepgo/jobs/remote-product-manager-saas-b2b",
   "title": "Remote Product Manager (Ukraine only)",
   "company": "Keepgo",
@@ -2954,19 +3058,6 @@
   "sourceUrl": "https://himalayas.app/companies/worldwide-clinical-trials/jobs/senior-medical-writer-and-evidence-analyst-9972767786?utm_source=api",
   "date": "2026-12-10T19:05:03+00:00",
   "dateAdded": "2026-12-10T19:05:03+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/abbott/jobs/business-manager",
-  "title": "Business Manager",
-  "company": "Abbott",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/abbott/jobs/business-manager?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/abbott/jobs/business-manager?utm_source=api",
-  "date": "2026-12-10T18:40:17+00:00",
-  "dateAdded": "2026-12-10T18:40:17+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/transperfect/jobs/player-support-agent-en-remote-6825654534",
@@ -3229,19 +3320,6 @@
   "dateAdded": "2026-12-10T03:29:35+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/ocrolus/jobs/account-manager",
-  "title": "Account Manager",
-  "company": "Ocrolus",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/ocrolus/jobs/account-manager?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/ocrolus/jobs/account-manager?utm_source=api",
-  "date": "2026-12-10T01:48:31+00:00",
-  "dateAdded": "2026-12-10T01:48:31+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/netomi/jobs/sdet-ii",
   "title": "SDET II",
   "company": "Netomi",
@@ -3305,19 +3383,6 @@
   "sourceUrl": "https://himalayas.app/companies/texas-hotel-management/jobs/director-of-amazon-brand-management-7484692641?utm_source=api",
   "date": "2026-12-10T00:58:43+00:00",
   "dateAdded": "2026-12-10T00:58:43+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global",
-  "title": "Jr. E-Commerce Assistant (Flex-Time) (Remote/Global)",
-  "company": "Motu Novu LLC",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/motu-novu-llc/jobs/jr-e-commerce-assistant-flex-time-remote-global?utm_source=api",
-  "date": "2026-12-10T00:43:48+00:00",
-  "dateAdded": "2026-12-10T00:43:48+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/motu-novu-llc/jobs/virtual-assistant-flex-remote-global",
@@ -3632,45 +3697,6 @@
   "dateAdded": "2026-12-09T23:11:26+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/tensorpass/jobs/android-engineer",
-  "title": "Android Engineer",
-  "company": "TensorPass",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/tensorpass/jobs/android-engineer?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/tensorpass/jobs/android-engineer?utm_source=api",
-  "date": "2026-12-09T23:11:26+00:00",
-  "dateAdded": "2026-12-09T23:11:26+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/tensorpass/jobs/ios-engineer",
-  "title": "iOS Engineer",
-  "company": "TensorPass",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/tensorpass/jobs/ios-engineer?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/tensorpass/jobs/ios-engineer?utm_source=api",
-  "date": "2026-12-09T23:11:25+00:00",
-  "dateAdded": "2026-12-09T23:11:25+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/tensorpass/jobs/sdk-engineer",
-  "title": "SDK Engineer",
-  "company": "TensorPass",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/tensorpass/jobs/sdk-engineer?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/tensorpass/jobs/sdk-engineer?utm_source=api",
-  "date": "2026-12-09T23:11:25+00:00",
-  "dateAdded": "2026-12-09T23:11:25+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/tensorpass/jobs/ai-engineer",
   "title": "AI Engineer",
   "company": "TensorPass",
@@ -3931,19 +3957,6 @@
   "dateAdded": "2026-12-09T18:31:58+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/browserstack/jobs/senior-sde-customer-engineering-automation-testing-selenium-pre-sales",
-  "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales &",
-  "company": "BrowserStack",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/browserstack/jobs/senior-sde-customer-engineering-automation-testing-selenium-pre-sales?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/browserstack/jobs/senior-sde-customer-engineering-automation-testing-selenium-pre-sales?utm_source=api",
-  "date": "2026-12-09T16:29:34+00:00",
-  "dateAdded": "2026-12-09T16:29:34+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/wsp-africa/jobs/senior-engineer-offshore-cables-mechanical",
   "title": "Senior Engineer - Offshore cables (Mechanical)",
   "company": "WSP Africa",
@@ -4202,19 +4215,6 @@
   "sourceUrl": "https://himalayas.app/companies/mashreq/jobs/senior-manager-risk-management?utm_source=api",
   "date": "2026-12-09T07:13:55+00:00",
   "dateAdded": "2026-12-09T07:13:55+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/gold-standard/jobs/compliance-officer-consultant-12-months-jan-dec-2027",
-  "title": "COMPLIANCE OFFICER  CONSULTANT - 12 MONTHS (JAN/DEC 2027)",
-  "company": "Gold Standard",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/gold-standard/jobs/compliance-officer-consultant-12-months-jan-dec-2027?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/gold-standard/jobs/compliance-officer-consultant-12-months-jan-dec-2027?utm_source=api",
-  "date": "2026-12-09T06:46:09+00:00",
-  "dateAdded": "2026-12-09T06:46:09+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/hudson-manpower/jobs/healthcare-research-biostatistics-professional",
@@ -4900,19 +4900,6 @@
   "dateAdded": "2026-12-07T14:19:05+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/bayer/jobs/therapy-business-manager",
-  "title": "Therapy Business Manager",
-  "company": "Bayer",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/bayer/jobs/therapy-business-manager?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/bayer/jobs/therapy-business-manager?utm_source=api",
-  "date": "2026-12-07T13:26:17+00:00",
-  "dateAdded": "2026-12-07T13:26:17+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/tort-experts/jobs/salesforce-weekend-administrator",
   "title": "Salesforce Weekend Administrator",
   "company": "Tort Experts",
@@ -5093,32 +5080,6 @@
   "sourceUrl": "https://himalayas.app/companies/teladoc-health/jobs/team-lead-engineering-technical-support?utm_source=api",
   "date": "2026-12-07T06:13:43+00:00",
   "dateAdded": "2026-12-07T06:13:43+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/welocalize/jobs/bengali-ads-quality-rater",
-  "title": "Bengali Ads Quality Rater",
-  "company": "Welocalize",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/welocalize/jobs/bengali-ads-quality-rater?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/welocalize/jobs/bengali-ads-quality-rater?utm_source=api",
-  "date": "2026-12-07T06:11:17+00:00",
-  "dateAdded": "2026-12-07T06:11:17+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/welocalize/jobs/urdu-ads-quality-rater-5140711569",
-  "title": "Urdu Ads Quality Rater",
-  "company": "Welocalize",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/welocalize/jobs/urdu-ads-quality-rater-5140711569?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/welocalize/jobs/urdu-ads-quality-rater-5140711569?utm_source=api",
-  "date": "2026-12-07T06:09:21+00:00",
-  "dateAdded": "2026-12-07T06:09:21+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/rolling-arrays/jobs/senior-content-gtm-specialist-inbound-outbound-gtm-ai-marketing",
@@ -5394,19 +5355,6 @@
   "dateAdded": "2026-12-06T07:47:09+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/nagarro/jobs/staff-engineer-react-native",
-  "title": "Staff Engineer (React Native)",
-  "company": "Nagarro",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/nagarro/jobs/staff-engineer-react-native?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/nagarro/jobs/staff-engineer-react-native?utm_source=api",
-  "date": "2026-12-06T07:09:01+00:00",
-  "dateAdded": "2026-12-06T07:09:01+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/mirantis/jobs/senior-software-engineer",
   "title": "Senior Software Engineer",
   "company": "Mirantis",
@@ -5431,19 +5379,6 @@
   "sourceUrl": "https://himalayas.app/companies/visual-data/jobs/accounts-executive-accounts-payable-bangalore-remote?utm_source=api",
   "date": "2026-12-06T05:49:48+00:00",
   "dateAdded": "2026-12-06T05:49:48+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/savanta/jobs/internal-vacancy-executive-clariti-client-services-india",
-  "title": "INTERNAL VACANCY | Executive | Clariti, Client Services | India",
-  "company": "Savanta",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/savanta/jobs/internal-vacancy-executive-clariti-client-services-india?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/savanta/jobs/internal-vacancy-executive-clariti-client-services-india?utm_source=api",
-  "date": "2026-12-06T04:25:16+00:00",
-  "dateAdded": "2026-12-06T04:25:16+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/cspring/jobs/ai-architect",
@@ -5745,19 +5680,6 @@
   "dateAdded": "2026-12-05T05:36:02+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/labcorp/jobs/employee-relations-associate",
-  "title": "Employee Relations Associate",
-  "company": "Labcorp",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/labcorp/jobs/employee-relations-associate?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/labcorp/jobs/employee-relations-associate?utm_source=api",
-  "date": "2026-12-05T05:32:53+00:00",
-  "dateAdded": "2026-12-05T05:32:53+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/fudme/jobs/appointment-scheduler-toronto",
   "title": "Appointment Scheduler - Toronto",
   "company": "FudMe",
@@ -5797,19 +5719,6 @@
   "dateAdded": "2026-12-05T04:25:22+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/akamai-technologies/jobs/technical-enablement-architect-ii",
-  "title": "Technical Enablement Architect II",
-  "company": "Akamai Technologies",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/akamai-technologies/jobs/technical-enablement-architect-ii?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/akamai-technologies/jobs/technical-enablement-architect-ii?utm_source=api",
-  "date": "2026-12-05T04:23:34+00:00",
-  "dateAdded": "2026-12-05T04:23:34+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/globalization-partners/jobs/human-resources-specialist-7053904583",
   "title": "Human Resources Specialist",
   "company": "Globalization Partners",
@@ -5821,19 +5730,6 @@
   "sourceUrl": "https://himalayas.app/companies/globalization-partners/jobs/human-resources-specialist-7053904583?utm_source=api",
   "date": "2026-12-05T03:55:42+00:00",
   "dateAdded": "2026-12-05T03:55:42+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/pureprofile/jobs/survey-programmer-decipher-india",
-  "title": "Survey Programmer - Decipher (India)",
-  "company": "Pureprofile",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/pureprofile/jobs/survey-programmer-decipher-india?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/pureprofile/jobs/survey-programmer-decipher-india?utm_source=api",
-  "date": "2026-12-05T02:47:33+00:00",
-  "dateAdded": "2026-12-05T02:47:33+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/lifelancer/jobs/sr-site-payments-associate-fsp",
@@ -6018,19 +5914,6 @@
   "dateAdded": "2026-12-05T00:19:35+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/miraclefeet/jobs/digital-systems-officer",
-  "title": "Digital Systems Officer",
-  "company": "MiracleFeet",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/miraclefeet/jobs/digital-systems-officer?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/miraclefeet/jobs/digital-systems-officer?utm_source=api",
-  "date": "2026-12-05T00:04:22+00:00",
-  "dateAdded": "2026-12-05T00:04:22+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/xperteez-technology/jobs/ai-trainer-swe-remote-contract-3631597170",
   "title": "AI Trainer (SWE), Remote - Contract",
   "company": "Xperteez Technology",
@@ -6070,19 +5953,6 @@
   "dateAdded": "2026-12-04T20:39:10+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/agilent-technologies/jobs/finance-reporting-analytics-ai-lead",
-  "title": "Finance Reporting, Analytics & AI Lead",
-  "company": "Agilent Technologies",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/agilent-technologies/jobs/finance-reporting-analytics-ai-lead?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/agilent-technologies/jobs/finance-reporting-analytics-ai-lead?utm_source=api",
-  "date": "2026-12-04T20:20:19+00:00",
-  "dateAdded": "2026-12-04T20:20:19+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/lifelancer/jobs/principal-site-payments-associate-fsp",
   "title": "Principal Site Payments Associate - FSP",
   "company": "Lifelancer",
@@ -6109,32 +5979,6 @@
   "dateAdded": "2026-12-04T19:10:02+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/jabil/jobs/sr-openbmc-firmware-engineer",
-  "title": "Sr. OpenBMC Firmware Engineer",
-  "company": "Jabil",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/jabil/jobs/sr-openbmc-firmware-engineer?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/jabil/jobs/sr-openbmc-firmware-engineer?utm_source=api",
-  "date": "2026-12-04T18:39:12+00:00",
-  "dateAdded": "2026-12-04T18:39:12+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/bare-international/jobs/us-accounts-customer-support-executive-remote",
-  "title": "US Accounts & Customer Support Executive - Remote",
-  "company": "BARE International",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/bare-international/jobs/us-accounts-customer-support-executive-remote?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/bare-international/jobs/us-accounts-customer-support-executive-remote?utm_source=api",
-  "date": "2026-12-04T18:27:10+00:00",
-  "dateAdded": "2026-12-04T18:27:10+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/centurylink/jobs/data-governance-analyst-ii-home-in-560094",
   "title": "DATA GOVERNANCE ANALYST II (HOME, IN, 560094)",
   "company": "CenturyLink",
@@ -6146,19 +5990,6 @@
   "sourceUrl": "https://himalayas.app/companies/centurylink/jobs/data-governance-analyst-ii-home-in-560094?utm_source=api",
   "date": "2026-12-04T17:34:56+00:00",
   "dateAdded": "2026-12-04T17:34:56+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/proximity-works/jobs/principal-engineer-applied-ai-data",
-  "title": "Principal Engineer - Applied AI & Data",
-  "company": "Proximity Works",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/proximity-works/jobs/principal-engineer-applied-ai-data?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/proximity-works/jobs/principal-engineer-applied-ai-data?utm_source=api",
-  "date": "2026-12-04T17:18:06+00:00",
-  "dateAdded": "2026-12-04T17:18:06+00:00"
  },
  {
   "id": "rm-1185979",
@@ -6198,19 +6029,6 @@
   "sourceUrl": "https://himalayas.app/companies/lifelancer/jobs/regulatory-operations-specialist-ii?utm_source=api",
   "date": "2026-12-04T12:27:41+00:00",
   "dateAdded": "2026-12-04T12:27:41+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/syneos-health-india-private-limited/jobs/tmf-specialist-ii",
-  "title": "TMF Specialist II",
-  "company": "Syneos Health India Private Limited",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/syneos-health-india-private-limited/jobs/tmf-specialist-ii?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/syneos-health-india-private-limited/jobs/tmf-specialist-ii?utm_source=api",
-  "date": "2026-12-04T07:02:09+00:00",
-  "dateAdded": "2026-12-04T07:02:09+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/learntastic/jobs/data-analytics-specialist",
@@ -6263,19 +6081,6 @@
   "dateAdded": "2026-12-04T00:54:33+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/icf/jobs/team-leader-pmu-lucknow-fixed-term",
-  "title": "Team Leader- PMU- Lucknow- Fixed Term",
-  "company": "ICF",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/icf/jobs/team-leader-pmu-lucknow-fixed-term?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/icf/jobs/team-leader-pmu-lucknow-fixed-term?utm_source=api",
-  "date": "2026-12-04T00:41:54+00:00",
-  "dateAdded": "2026-12-04T00:41:54+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/srijan-technologies/jobs/lead-ai-engineer",
   "title": "Lead AI Engineer..",
   "company": "Srijan Technologies",
@@ -6287,19 +6092,6 @@
   "sourceUrl": "https://himalayas.app/companies/srijan-technologies/jobs/lead-ai-engineer?utm_source=api",
   "date": "2026-12-04T00:07:07+00:00",
   "dateAdded": "2026-12-04T00:07:07+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/jabil/jobs/principal-design-engineer-openbmc-firmware",
-  "title": "Principal Design Engineer – OpenBMC Firmware",
-  "company": "Jabil",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/jabil/jobs/principal-design-engineer-openbmc-firmware?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/jabil/jobs/principal-design-engineer-openbmc-firmware?utm_source=api",
-  "date": "2026-12-03T23:53:32+00:00",
-  "dateAdded": "2026-12-03T23:53:32+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/vivantify-technology-solutions-india-pvt-ltd/jobs/senior-specialist-software-engineering-net-azure-reactjs-full-stack",
@@ -6315,32 +6107,6 @@
   "dateAdded": "2026-12-03T23:43:08+00:00"
  },
  {
-  "id": "hm-https://himalayas.app/companies/vrinda-international/jobs/tele-business-consultant",
-  "title": "Tele Business Consultant",
-  "company": "Vrinda International",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/vrinda-international/jobs/tele-business-consultant?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/vrinda-international/jobs/tele-business-consultant?utm_source=api",
-  "date": "2026-12-03T23:31:05+00:00",
-  "dateAdded": "2026-12-03T23:31:05+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/eplus-inc/jobs/agentic-ai-developer-req-1512",
-  "title": "Agentic AI Developer, Req #1512",
-  "company": "ePlus inc.",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/eplus-inc/jobs/agentic-ai-developer-req-1512?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/eplus-inc/jobs/agentic-ai-developer-req-1512?utm_source=api",
-  "date": "2026-12-03T23:27:57+00:00",
-  "dateAdded": "2026-12-03T23:27:57+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-servicenow-grc",
   "title": "Associate Staff Engineer, ServiceNow (GRC)",
   "company": "Nagarro",
@@ -6352,19 +6118,6 @@
   "sourceUrl": "https://himalayas.app/companies/nagarro/jobs/associate-staff-engineer-servicenow-grc?utm_source=api",
   "date": "2026-12-03T23:14:08+00:00",
   "dateAdded": "2026-12-03T23:14:08+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/vrinda-international/jobs/siebel-product-modelling-configuration",
-  "title": "SIEBEL PRODUCT MODELLING / CONFIGURATION",
-  "company": "Vrinda International",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/vrinda-international/jobs/siebel-product-modelling-configuration?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/vrinda-international/jobs/siebel-product-modelling-configuration?utm_source=api",
-  "date": "2026-12-03T23:05:27+00:00",
-  "dateAdded": "2026-12-03T23:05:27+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/the-cognitive/jobs/founding-sdr",
@@ -6415,84 +6168,6 @@
   "sourceUrl": "https://himalayas.app/companies/vivantify-technology-solutions-india-pvt-ltd/jobs/technical-architect-net-azure?utm_source=api",
   "date": "2026-12-03T21:19:15+00:00",
   "dateAdded": "2026-12-03T21:19:15+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/editflow/jobs/video-editor-freelance-remote-german-speaking",
-  "title": "Video Editor (freelance, remote, German speaking)",
-  "company": "EditFlow",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/editflow/jobs/video-editor-freelance-remote-german-speaking?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/editflow/jobs/video-editor-freelance-remote-german-speaking?utm_source=api",
-  "date": "2026-12-02T23:07:08+00:00",
-  "dateAdded": "2026-12-02T23:07:08+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/highticket-io/jobs/ai-video-editor-paid-ads",
-  "title": "AI Video Editor (Paid Ads)",
-  "company": "HighTicket.io",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/highticket-io/jobs/ai-video-editor-paid-ads?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/highticket-io/jobs/ai-video-editor-paid-ads?utm_source=api",
-  "date": "2026-12-02T23:07:08+00:00",
-  "dateAdded": "2026-12-02T23:07:08+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/livyo/jobs/outbound-specialist-remote-part-time",
-  "title": "Outbound Specialist (Remote, Part-time)",
-  "company": "Livyo",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/livyo/jobs/outbound-specialist-remote-part-time?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/livyo/jobs/outbound-specialist-remote-part-time?utm_source=api",
-  "date": "2026-12-02T23:07:08+00:00",
-  "dateAdded": "2026-12-02T23:07:08+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/livyo/jobs/growth-intern-remote-india",
-  "title": "Growth Intern (Remote, India)",
-  "company": "Livyo",
-  "location": "Worldwide",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/livyo/jobs/growth-intern-remote-india?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/livyo/jobs/growth-intern-remote-india?utm_source=api",
-  "date": "2026-12-02T23:07:07+00:00",
-  "dateAdded": "2026-12-02T23:07:07+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/microcom/jobs/generative-ai-engineer-llm-rag-python",
-  "title": "Generative AI Engineer – LLM, RAG, Python",
-  "company": "Microcom",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/microcom/jobs/generative-ai-engineer-llm-rag-python?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/microcom/jobs/generative-ai-engineer-llm-rag-python?utm_source=api",
-  "date": "2026-12-02T21:37:17+00:00",
-  "dateAdded": "2026-12-02T21:37:17+00:00"
- },
- {
-  "id": "hm-https://himalayas.app/companies/mdoc/jobs/lead-ml-scientist",
-  "title": "Lead, ML Scientist",
-  "company": "mDoc",
-  "location": "Worldwide",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://himalayas.app/companies/mdoc/jobs/lead-ml-scientist?utm_source=api",
-  "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/mdoc/jobs/lead-ml-scientist?utm_source=api",
-  "date": "2026-12-02T21:37:16+00:00",
-  "dateAdded": "2026-12-02T21:37:16+00:00"
  },
  {
   "id": "rm-1749306",
