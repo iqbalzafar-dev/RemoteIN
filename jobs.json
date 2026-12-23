@@ -4295,17 +4295,6 @@
   "dateAdded": "2026-12-16T10:55:25+00:00"
  },
  {
-  "id": "gh-twilio-8486142",
-  "title": "Technical Support Engineer 2",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142",
-  "date": "2026-12-16T10:43:24+00:00",
-  "dateAdded": "2026-12-16T10:43:24+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/perle/jobs/language-lead-hindi-india",
   "title": "Language Lead - Hindi (India)",
   "company": "Perle",
@@ -6572,6 +6561,17 @@
   "dateAdded": "2026-11-06T07:30:27+00:00"
  },
  {
+  "id": "gh-twilio-8028473",
+  "title": "Technical Support Engineer 2",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
+  "date": "2026-11-05T14:57:26+00:00",
+  "dateAdded": "2026-11-05T14:57:26+00:00"
+ },
+ {
   "id": "gh-gitlab-8887401002",
   "title": "Strategic Account Executive - India",
   "company": "Gitlab",
@@ -6603,17 +6603,6 @@
   "url": "https://jobs.lever.co/outreach/75b437e3-8c71-4df7-905b-fddf7c68fd19",
   "date": "2026-10-19T10:26:32+00:00",
   "dateAdded": "2026-10-19T10:26:32+00:00"
- },
- {
-  "id": "gh-databricks-8876613002",
-  "title": "Forward Deployed Engineer (FDE)",
-  "company": "Databricks",
-  "location": "Remote - India; Karnataka, India",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
-  "date": "2026-10-19T04:41:09+00:00",
-  "dateAdded": "2026-10-19T04:41:09+00:00"
  },
  {
   "id": "gh-databricks-8876680002",
@@ -6823,17 +6812,6 @@
   "url": "https://jobs.ashbyhq.com/ElevenLabs/e2bc0a9f-15b5-49a1-a796-2dc9b2f5b7ac",
   "date": "2026-08-20T08:59:17+00:00",
   "dateAdded": "2026-08-20T08:59:17+00:00"
- },
- {
-  "id": "gh-bitwarden-7872037003",
-  "title": "Staff Software Engineer (Secrets Manager)",
-  "company": "Bitwarden",
-  "location": "Noida",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://bitwarden.com/careers/7872037003/?gh_jid=7872037003",
-  "date": "2026-08-18T17:53:31+00:00",
-  "dateAdded": "2026-08-18T17:53:31+00:00"
  },
  {
   "id": "ab-clickhouse-68a6a77c-f289-474f-987c-42bea4faca40",
