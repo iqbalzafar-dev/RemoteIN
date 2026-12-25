@@ -5,83 +5,369 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#000000" />
 <title>RemoteIN: Verified remote jobs for India and APAC</title>
+<meta name="description" content="Verified remote jobs for India and APAC, checked from company career pages and job boards." />
+<meta property="og:title" content="RemoteIN: Verified remote jobs for India and APAC" />
+<meta property="og:description" content="Verified remote jobs for India and APAC, checked from company career pages and job boards." />
 <style>
 :root{
-  --bg:#000;--bg2:#0a0a0f;--card:rgba(255,255,255,.045);--card-hover:rgba(255,255,255,.075);
-  --line:rgba(255,255,255,.09);--text:#f5f5f7;--muted:#86868b;--accent:#0a84ff;--accent2:#5e5ce6;
-  --good:#30d158;--warn:#ff9f0a;--violet:#bf5af2;--glass:rgba(18,18,22,.72);--seg:rgba(118,118,128,.24);--seg-on:#636366;
+  --bg:#050508;--bg2:#0d0d14;
+  --card:rgba(255,255,255,.055);--card-hover:rgba(255,255,255,.09);
+  --line:rgba(255,255,255,.10);--line-strong:rgba(255,255,255,.16);
+  --spec:rgba(255,255,255,.18);
+  --text:#f5f5f7;--muted:#98989f;--accent:#0a84ff;--accent2:#5e5ce6;
+  --good:#30d158;--warn:#ff9f0a;--violet:#bf5af2;
+  --glass:rgba(16,16,22,.68);--glass-panel:rgba(24,24,32,.56);
+  --seg:rgba(118,118,128,.24);--seg-on:rgba(99,99,102,.88);
+  --shadow-sm:0 4px 20px rgba(0,0,0,.28);
+  --shadow-md:0 12px 36px rgba(0,0,0,.38);
 }
 [data-theme="light"]{
-  --bg:#f5f5f7;--bg2:#fff;--card:rgba(255,255,255,.8);--card-hover:#fff;
-  --line:rgba(0,0,0,.08);--text:#1d1d1f;--muted:#6e6e73;--accent:#0071e3;--accent2:#5856d6;
-  --good:#248a3d;--warn:#b25000;--violet:#8944ab;--glass:rgba(245,245,247,.78);--seg:rgba(118,118,128,.12);--seg-on:#fff;
+  --bg:#f2f2f7;--bg2:#fff;
+  --card:rgba(255,255,255,.68);--card-hover:rgba(255,255,255,.9);
+  --line:rgba(0,0,0,.08);--line-strong:rgba(0,0,0,.11);
+  --spec:rgba(255,255,255,.95);
+  --text:#1d1d1f;--muted:#636369;--accent:#0071e3;--accent2:#5856d6;
+  --good:#248a3d;--warn:#b25000;--violet:#8944ab;
+  --glass:rgba(246,246,250,.72);--glass-panel:rgba(255,255,255,.62);
+  --seg:rgba(118,118,128,.12);--seg-on:#fff;
+  --shadow-sm:0 4px 18px rgba(0,0,0,.055);
+  --shadow-md:0 12px 32px rgba(0,0,0,.08);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
-body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Inter","Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased;letter-spacing:-.011em;padding-top:env(safe-area-inset-top,0px)}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
-  background:radial-gradient(60% 40% at 15% 0%,rgba(10,132,255,.22),transparent 70%),radial-gradient(50% 35% at 90% 5%,rgba(94,92,230,.2),transparent 70%),radial-gradient(40% 30% at 50% 100%,rgba(191,90,242,.1),transparent 70%)}
-[data-theme="light"] body::before{opacity:.55}
-header{position:sticky;top:0;z-index:50;background:var(--glass);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);border-bottom:1px solid var(--line)}
-.nav{max-width:920px;margin:0 auto;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Inter","Segoe UI",Roboto,sans-serif;
+  background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;
+  -webkit-font-smoothing:antialiased;letter-spacing:-.011em;
+  padding-top:env(safe-area-inset-top,0px);overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(52% 42% at 12% 0%,rgba(10,132,255,.28),transparent 70%),
+    radial-gradient(46% 38% at 92% 4%,rgba(94,92,230,.24),transparent 70%),
+    radial-gradient(36% 34% at 78% 48%,rgba(191,90,242,.13),transparent 72%),
+    radial-gradient(44% 34% at 22% 96%,rgba(48,209,88,.10),transparent 72%);
+}
+[data-theme="light"] body::before{
+  background:
+    radial-gradient(52% 42% at 12% 0%,rgba(0,113,227,.18),transparent 70%),
+    radial-gradient(46% 38% at 92% 4%,rgba(88,86,214,.16),transparent 70%),
+    radial-gradient(36% 34% at 78% 48%,rgba(137,68,171,.10),transparent 72%),
+    radial-gradient(44% 34% at 22% 96%,rgba(36,138,61,.08),transparent 72%);
+}
+header{
+  position:sticky;top:0;z-index:50;background:var(--glass);
+  -webkit-backdrop-filter:saturate(190%) blur(26px);backdrop-filter:saturate(190%) blur(26px);
+  border-bottom:1px solid var(--line);
+  box-shadow:inset 0 -1px 0 rgba(255,255,255,.04);
+}
+.nav{max-width:960px;margin:0 auto;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .brand{display:flex;align-items:center;gap:10px}
-.brand h1{font-size:1.2rem;font-weight:700;letter-spacing:-.03em}
+.brand h1{font-size:1.2rem;font-weight:700;letter-spacing:-.035em}
 .brand h1 span{background:linear-gradient(120deg,var(--accent),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
-.count{font-size:.75rem;font-weight:600;color:var(--muted);background:var(--seg);padding:3px 10px;border-radius:99px;font-variant-numeric:tabular-nums}
-.icon-btn{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--seg);color:var(--text);cursor:pointer;font-size:1rem;display:grid;place-items:center;transition:transform .2s}
+.count{
+  font-size:.75rem;font-weight:600;color:var(--muted);background:var(--seg);
+  border:1px solid var(--line);padding:3px 11px;border-radius:99px;font-variant-numeric:tabular-nums;
+}
+.icon-btn{
+  width:36px;height:36px;border-radius:50%;border:1px solid var(--line-strong);
+  background:var(--card);color:var(--text);cursor:pointer;font-size:1rem;
+  display:grid;place-items:center;box-shadow:inset 0 1px 0 var(--spec),var(--shadow-sm);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  transition:transform .2s,background .2s;
+}
 .icon-btn:active{transform:scale(.92)}
-main{max-width:920px;margin:0 auto;padding:30px 18px 20px;flex:1;width:100%}
-.hero{margin-bottom:26px}
-.hero h2{font-size:clamp(1.9rem,6vw,3rem);font-weight:700;letter-spacing:-.045em;line-height:1.06;max-width:15em}
+@media (hover:hover){.icon-btn:hover{background:var(--card-hover)}}
+
+main{max-width:960px;margin:0 auto;padding:24px 18px 24px;flex:1;width:100%}
+.hero{margin-bottom:20px}
+.hero-copy{min-width:0}
+.hero h2{font-size:clamp(1.75rem,4.6vw,2.55rem);font-weight:700;letter-spacing:-.045em;line-height:1.06;max-width:18em}
 .hero h2 em{font-style:normal;background:linear-gradient(120deg,var(--accent) 10%,var(--violet) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{margin-top:12px;color:var(--muted);font-size:1rem;max-width:34em;line-height:1.5}
-.live{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:.8rem;color:var(--muted);background:var(--card);border:1px solid var(--line);padding:6px 12px;border-radius:99px}
+.hero p{margin-top:9px;color:var(--muted);font-size:.94rem;max-width:46em;line-height:1.5}
+.live{
+  display:inline-flex;align-items:center;gap:8px;margin-top:12px;flex:none;
+  font-size:.79rem;font-weight:500;color:var(--muted);
+  background:var(--glass-panel);border:1px solid var(--line-strong);
+  box-shadow:inset 0 1px 0 var(--spec),var(--shadow-sm);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);
+  padding:7px 14px;border-radius:99px;white-space:nowrap;
+}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--good);box-shadow:0 0 0 0 rgba(48,209,88,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 8px rgba(48,209,88,0)}100%{box-shadow:0 0 0 0 rgba(48,209,88,0)}}
-.controls{display:flex;flex-direction:column;gap:12px;margin-bottom:18px}
+
+.layout{display:flex;flex-direction:column;gap:16px}
+.controls{display:flex;flex-direction:column;gap:11px}
+.side-head,.f-label,.side-meta{display:none}
 .row{display:flex;gap:8px;align-items:center}
-.search{position:relative;flex:1}
+.row > .f-group:first-child{flex:1;min-width:0}
+:root{
+  --aqua:cubic-bezier(.22,1,.36,1);
+  --spring:cubic-bezier(.34,1.56,.64,1);
+}
+body,header,.controls,.job,.search input,.more,.empty{
+  transition:background-color .38s var(--aqua),border-color .32s var(--aqua),color .28s var(--aqua),box-shadow .32s var(--aqua);
+}
+.row > .f-group:last-child{flex:none}
+.search{position:relative;flex:1;min-width:0}
 .search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
-.search input{width:100%;padding:12px 70px 12px 40px;background:var(--seg);border:1px solid transparent;border-radius:12px;color:var(--text);font:inherit;font-size:.95rem;outline:none;transition:border-color .2s,background .2s}
-.search input:focus{border-color:var(--accent);background:var(--card-hover)}
+.search input{
+  width:100%;padding:11px 58px 11px 40px;background:var(--card);
+  border:1px solid var(--line-strong);border-radius:14px;color:var(--text);
+  font:inherit;font-size:.93rem;outline:none;
+  box-shadow:inset 0 1px 0 var(--spec);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  transition:border-color .25s var(--aqua),background .25s var(--aqua),box-shadow .25s var(--aqua);
+}
+.search input:focus{border-color:var(--accent);background:var(--card-hover);box-shadow:0 0 0 3.5px rgba(10,132,255,.2)}
 .search kbd{position:absolute;right:12px;top:50%;transform:translateY(-50%);font:inherit;font-size:.7rem;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:1px 7px}
-.search .clear{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:var(--muted);color:var(--bg);border:none;width:18px;height:18px;border-radius:50%;cursor:pointer;font-size:.8rem;line-height:1;display:none}
-select{background:var(--seg);border:none;color:var(--text);border-radius:12px;padding:12px 12px;font:inherit;font-size:.85rem;outline:none;cursor:pointer}
+.search .clear{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:var(--muted);color:var(--bg);border:none;width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.82rem;line-height:1;display:none;transition:transform .22s var(--spring)}
+.search .clear:active{transform:translateY(-50%) scale(.84)}
+
 .filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.seg{display:inline-flex;background:var(--seg);border-radius:10px;padding:2px}
-.seg button{border:none;background:transparent;color:var(--muted);font:inherit;font-size:.82rem;font-weight:600;padding:6px 14px;border-radius:8px;cursor:pointer;transition:all .2s}
-.seg button.on{background:var(--seg-on);color:var(--text);box-shadow:0 1px 4px rgba(0,0,0,.25)}
-.pills{display:flex;flex-wrap:wrap;gap:6px}
-.pill{border:1px solid var(--line);background:var(--card);color:var(--muted);font:inherit;font-size:.78rem;font-weight:600;padding:6px 13px;border-radius:99px;cursor:pointer;transition:all .2s}
-.pill.on{background:var(--text);color:var(--bg);border-color:var(--text)}
-button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-#list{display:flex;flex-direction:column;gap:10px}
-.job{--mx:50%;--my:50%;position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 18px;border-radius:18px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none;overflow:hidden;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:background .25s,border-color .25s,transform .25s}
-.job::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx) var(--my),rgba(10,132,255,.16),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
-@media (hover:hover){.job:hover{background:var(--card-hover);border-color:rgba(10,132,255,.45);transform:translateY(-1px)}.job:hover::before{opacity:1}}
-.main{flex:1;min-width:0;position:relative}
-.title{display:flex;align-items:center;gap:8px;font-size:1rem;font-weight:600;letter-spacing:-.02em}
-.title span.t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.co{font-size:.84rem;color:var(--muted);margin:3px 0 10px}
-.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.72rem}
-.b{padding:3px 9px;border-radius:99px;font-weight:600;border:1px solid transparent}
-.b.tech{background:rgba(10,132,255,.14);color:var(--accent)}
-.b.nontech{background:rgba(48,209,88,.14);color:var(--good)}
-.b.loc{background:var(--seg);color:var(--muted)}
-.b.india{background:rgba(255,159,10,.14);color:var(--warn)}
-.b.apac{background:rgba(191,90,242,.14);color:var(--violet)}
-.b.rem{background:transparent;border-color:var(--line);color:var(--muted)}
-.new{font-size:.62rem;font-weight:700;color:#fff;background:linear-gradient(120deg,#ff453a,#ff9f0a);padding:2px 7px;border-radius:99px;flex:none}
-.when{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums;font-size:.74rem}
+.f-group{display:flex;flex-direction:column;gap:6px}
+
+/* Aquamorphic liquid sliding controls */
+.seg{
+  position:relative;display:inline-flex;align-items:center;
+  background:var(--seg);border:1px solid var(--line);
+  border-radius:14px;padding:3px;overflow:hidden;
+  box-shadow:inset 0 1px 3px rgba(0,0,0,.16);
+}
+.seg-thumb{
+  position:absolute;top:3px;left:0;height:calc(100% - 6px);width:0;
+  border-radius:11px;pointer-events:none;z-index:0;
+  background:linear-gradient(145deg,rgba(255,255,255,.22),rgba(255,255,255,.06));
+  background-color:var(--seg-on);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 3px 10px rgba(0,0,0,.22);
+  transform:translate3d(0,0,0);
+  transition:transform .46s var(--aqua),width .46s var(--aqua),opacity .25s var(--aqua);
+  will-change:transform,width;
+}
+[data-theme="light"] .seg-thumb{
+  background:linear-gradient(145deg,#fff,rgba(248,248,252,.92));
+  box-shadow:inset 0 1px 0 #fff,0 3px 10px rgba(0,0,0,.10);
+}
+.seg-thumb::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;opacity:0;
+  background:linear-gradient(90deg,transparent,rgba(10,132,255,.24),rgba(191,90,242,.20),transparent);
+  transition:opacity .22s ease;
+}
+.seg-thumb.is-flowing::after{opacity:1}
+.seg-thumb.is-flowing{animation:waterStretch .42s var(--aqua)}
+@keyframes waterStretch{
+  0%{scale:1 1}
+  38%{scale:1.08 .92}
+  72%{scale:.98 1.03}
+  100%{scale:1 1}
+}
+.seg button{
+  position:relative;z-index:1;overflow:hidden;
+  border:none;background:transparent;color:var(--muted);font:inherit;font-size:.82rem;
+  font-weight:600;padding:8px 14px;border-radius:11px;cursor:pointer;white-space:nowrap;
+  transition:color .28s var(--aqua),transform .22s var(--spring);
+  -webkit-tap-highlight-color:transparent;
+}
+.seg button.on{color:var(--text)}
+.seg button:active{transform:scale(.93)}
+.seg-sort button{padding:8px 13px}
+
+.pills{position:relative;display:flex;flex-wrap:wrap;gap:6px;padding:0}
+.pill-thumb{
+  position:absolute;top:0;left:0;width:0;height:0;
+  border-radius:99px;pointer-events:none;z-index:0;
+  background:linear-gradient(135deg,var(--text),color-mix(in srgb,var(--text) 82%,var(--accent)));
+  box-shadow:0 4px 16px rgba(10,132,255,.22),inset 0 1px 0 rgba(255,255,255,.28);
+  transform:translate3d(0,0,0);
+  transition:transform .5s var(--aqua),width .46s var(--aqua),height .35s var(--aqua);
+  will-change:transform,width;
+}
+.pill-thumb.is-flowing{animation:waterStretch .44s var(--aqua)}
+.pill{
+  position:relative;z-index:1;overflow:hidden;
+  border:1px solid var(--line-strong);background:var(--card);color:var(--muted);
+  font:inherit;font-size:.78rem;font-weight:600;padding:7px 13px;border-radius:99px;
+  cursor:pointer;box-shadow:inset 0 1px 0 var(--spec);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  transition:color .3s var(--aqua),border-color .3s var(--aqua),background .28s var(--aqua),transform .22s var(--spring);
+  -webkit-tap-highlight-color:transparent;
+}
+.pill.on{background:transparent;color:var(--bg);border-color:transparent;box-shadow:none}
+.pill:active{transform:scale(.92)}
+
+/* Water-droplet click ripple */
+.ripple{
+  position:absolute;border-radius:50%;pointer-events:none;z-index:2;
+  background:radial-gradient(circle,rgba(10,132,255,.42) 0%,rgba(94,92,230,.22) 45%,transparent 72%);
+  transform:translate(-50%,-50%) scale(0);
+  animation:aquaRipple .62s var(--aqua) forwards;
+}
+.pill.on .ripple{background:radial-gradient(circle,rgba(255,255,255,.42) 0%,rgba(255,255,255,.12) 50%,transparent 72%)}
+.icon-btn{position:relative;overflow:hidden}
+.icon-btn.spin{animation:themePop .52s var(--spring)}
+@keyframes aquaRipple{
+  0%{transform:translate(-50%,-50%) scale(0);opacity:.95}
+  100%{transform:translate(-50%,-50%) scale(2.8);opacity:0}
+}
+@keyframes themePop{
+  0%{transform:scale(.82) rotate(-30deg)}
+  55%{transform:scale(1.1) rotate(12deg)}
+  100%{transform:scale(1) rotate(0)}
+}
+
+.reset-btn{
+  position:relative;overflow:hidden;
+  border:1px solid var(--line-strong);background:transparent;color:var(--accent);
+  font:inherit;font-size:.78rem;font-weight:600;padding:6px 12px;border-radius:99px;
+  cursor:pointer;transition:background .22s,transform .22s var(--spring);display:none;
+}
+.reset-btn:active{transform:scale(.92)}
+.reset-btn.show{display:inline-flex;align-items:center;gap:4px}
+@media (hover:hover){.reset-btn:hover{background:rgba(10,132,255,.12)}}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.results{min-width:0}
+#list{display:grid;grid-template-columns:1fr;gap:12px}
+.job{
+  --mx:50%;--my:50%;position:relative;display:flex;align-items:center;justify-content:space-between;
+  gap:14px;padding:16px 18px;border-radius:20px;background:var(--glass-panel);
+  border:1px solid var(--line-strong);color:inherit;text-decoration:none;overflow:hidden;
+  box-shadow:inset 0 1px 0 var(--spec),var(--shadow-sm);
+  -webkit-backdrop-filter:saturate(185%) blur(22px);backdrop-filter:saturate(185%) blur(22px);
+  transition:background .28s var(--aqua),border-color .28s var(--aqua),transform .26s var(--spring),box-shadow .28s var(--aqua);
+}
+.job.aqua-in{
+  opacity:0;
+  animation:aquaCardIn .48s var(--aqua) forwards;
+  animation-delay:var(--d,0ms);
+}
+@keyframes aquaCardIn{
+  0%{opacity:0;transform:translate3d(0,14px,0) scale(.985)}
+  100%{opacity:1;transform:translate3d(0,0,0) scale(1)}
+}
+.job:active{transform:scale(.982)}
+.job::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(280px circle at var(--mx) var(--my),rgba(10,132,255,.17),transparent 70%);
+  opacity:0;transition:opacity .3s;pointer-events:none;
+}
+@media (hover:hover){
+  .job:hover{
+    background:var(--card-hover);border-color:rgba(10,132,255,.48);
+    transform:translateY(-2px);box-shadow:inset 0 1px 0 var(--spec),var(--shadow-md);
+  }
+  .job:hover::before{opacity:1}
+}
+.main{flex:1;min-width:0;position:relative;display:flex;flex-direction:column}
+.title{display:flex;align-items:flex-start;gap:8px;font-size:1rem;font-weight:600;letter-spacing:-.02em;line-height:1.3}
+.title span.t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-width:0}
+.co{font-size:.85rem;color:var(--muted);margin:4px 0 12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.72rem;margin-top:auto}
+.b{padding:3px 10px;border-radius:99px;font-weight:600;border:1px solid transparent;line-height:1.35}
+.b.tech{background:rgba(10,132,255,.15);color:var(--accent);border-color:rgba(10,132,255,.18)}
+.b.nontech{background:rgba(48,209,88,.14);color:var(--good);border-color:rgba(48,209,88,.18)}
+.b.loc{background:var(--seg);color:var(--muted);border-color:var(--line)}
+.b.india{background:rgba(255,159,10,.15);color:var(--warn);border-color:rgba(255,159,10,.2)}
+.b.apac{background:rgba(191,90,242,.15);color:var(--violet);border-color:rgba(191,90,242,.2)}
+.b.rem{background:transparent;border-color:var(--line-strong);color:var(--muted)}
+.new{font-size:.6rem;font-weight:700;color:#fff;background:linear-gradient(120deg,#ff453a,#ff9f0a);padding:2px 7px;border-radius:99px;flex:none;margin-top:2px}
+.when{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums;font-size:.74rem;white-space:nowrap}
 .when.fresh{color:var(--accent);font-weight:600}
-.go{position:relative;flex:none;background:var(--text);color:var(--bg);font-size:.8rem;font-weight:600;padding:8px 16px;border-radius:99px}
-.via{display:block;margin-top:8px;font-size:.7rem;color:var(--muted)}
-.more{margin:18px auto 0;display:block;background:var(--seg);color:var(--text);border:none;font:inherit;font-weight:600;font-size:.88rem;padding:11px 26px;border-radius:99px;cursor:pointer}
-.empty{text-align:center;padding:56px 16px;color:var(--muted);line-height:1.6}
+.foot-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.via{font-size:.71rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.go{
+  position:relative;flex:none;background:var(--text);color:var(--bg);
+  font-size:.8rem;font-weight:600;padding:8px 16px;border-radius:99px;
+  box-shadow:0 3px 10px rgba(0,0,0,.18);transition:transform .2s,opacity .2s;
+}
+@media (hover:hover){.job:hover .go{transform:scale(1.03)}}
+.more{
+  margin:22px auto 0;display:block;background:var(--glass-panel);color:var(--text);
+  border:1px solid var(--line-strong);font:inherit;font-weight:600;font-size:.88rem;
+  padding:12px 28px;border-radius:99px;cursor:pointer;
+  box-shadow:inset 0 1px 0 var(--spec),var(--shadow-sm);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);
+  transition:background .2s,transform .2s;
+}
+@media (hover:hover){.more:hover{background:var(--card-hover);transform:translateY(-1px)}}
+.empty{
+  grid-column:1/-1;text-align:center;padding:56px 18px;color:var(--muted);line-height:1.6;
+  background:var(--glass-panel);border:1px solid var(--line-strong);border-radius:22px;
+  box-shadow:inset 0 1px 0 var(--spec),var(--shadow-sm);
+  -webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);
+}
 .empty b{display:block;color:var(--text);font-size:1.05rem;margin-bottom:4px}
-footer{max-width:920px;margin:0 auto;width:100%;padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);color:var(--muted);font-size:.76rem;line-height:1.7}
+footer{
+  max-width:960px;margin:0 auto;width:100%;
+  padding:24px 18px calc(28px + env(safe-area-inset-bottom,0px));
+  border-top:1px solid var(--line);color:var(--muted);font-size:.77rem;line-height:1.7;
+}
 footer a{color:var(--accent);text-decoration:none}
-@media (max-width:640px){.go{display:none}.job{padding:14px 15px}.nav{padding:10px 14px}main{padding:22px 14px 16px}}
+
+/* Tablet: balanced 2-column cards, controls across top */
+@media (min-width:700px) and (max-width:1023px){
+  #list{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .job{flex-direction:column;align-items:stretch}
+  .job > .go{display:none}
+  .foot-row .go-inline{display:inline-flex}
+}
+.go-inline{display:none}
+
+/* Desktop (~1400px): shorter hero, sticky Apple glass left sidebar, 2-column cards */
+@media (min-width:1024px){
+  .nav,main,footer{max-width:1400px;padding-left:28px;padding-right:28px}
+  main{padding-top:20px;padding-bottom:28px}
+  .hero{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:18px}
+  .hero h2{font-size:clamp(1.7rem,2.7vw,2.2rem);max-width:none}
+  .hero p{margin-top:6px;font-size:.9rem;max-width:62ch}
+  .live{margin-top:0;margin-bottom:2px}
+  .layout{display:grid;grid-template-columns:292px minmax(0,1fr);gap:22px;align-items:start}
+  .controls{
+    position:sticky;top:76px;gap:16px;padding:18px;border-radius:22px;
+    background:var(--glass-panel);border:1px solid var(--line-strong);
+    box-shadow:inset 0 1px 0 var(--spec),var(--shadow-md);
+    -webkit-backdrop-filter:saturate(195%) blur(28px);backdrop-filter:saturate(195%) blur(28px);
+  }
+  .side-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  .side-head span{font-size:.78rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}
+  .f-label{display:block;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  .row{flex-direction:column;align-items:stretch;gap:12px}
+  .row > .f-group{flex:none}
+  .search input{padding:10px 44px 10px 38px;font-size:.88rem}
+  select{width:100%;padding:10px 12px;font-size:.86rem}
+  .filters{flex-direction:column;align-items:stretch;gap:14px}
+  .seg-sort{display:grid;grid-template-columns:repeat(2,1fr);width:100%}
+  .seg{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
+  .seg-sort{grid-template-columns:repeat(2,1fr)}
+  .seg button{padding:8px 8px;font-size:.79rem}
+  .pills{gap:7px}
+  .pill{padding:6px 12px;font-size:.77rem}
+  .side-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:10px;border-top:1px solid var(--line);font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+  #list{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .job{flex-direction:column;align-items:stretch;padding:18px 20px;height:100%}
+  .job > .go{display:none}
+  .foot-row .go-inline{display:inline-flex}
+  .title{font-size:1.02rem}
+  .co{margin:4px 0 14px}
+}
+
+/* Mobile: clean compact original stacked layout */
+@media (max-width:640px){
+  .go,.go-inline{display:none!important}
+  .job{padding:14px 15px;border-radius:17px}
+  .nav{padding:10px 14px}
+  main{padding:18px 14px 18px}
+  .hero{margin-bottom:16px}
+  .hero h2{font-size:clamp(1.65rem,7vw,2.1rem)}
+  .hero p{font-size:.89rem}
+  .live{margin-top:11px;font-size:.76rem;padding:6px 12px}
+  .row{gap:7px}
+  select{padding:11px 10px;font-size:.83rem}
+  .title span.t{white-space:normal}
+  .foot-row{margin-top:8px}
+  .foot-row:empty{display:none}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -93,34 +379,59 @@ footer a{color:var(--accent);text-decoration:none}
 
 <main>
   <section class="hero">
-    <h2>Remote work, open to <em>India</em> and APAC.</h2>
-    <p>Every listing is fully remote and hiring from India or APAC. Checked straight from company career pages, refreshed every hour.</p>
+    <div class="hero-copy">
+      <h2>Remote work, open to <em>India</em> and APAC.</h2>
+      <p>Remote jobs screened for India and region-wide APAC eligibility from Greenhouse, Lever, Ashby, SmartRecruiters and Workable career pages, plus Remotive, Himalayas, Jobicy and Remote OK. Worldwide listings are tagged to verify eligibility. Refreshed hourly.</p>
+    </div>
     <div class="live"><span class="dot"></span><span id="fresh">Checking latest jobs</span></div>
   </section>
 
-  <div class="controls">
-    <div class="row">
-      <div class="search">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="q" type="search" placeholder="Search roles or companies" autocomplete="off" />
-        <kbd id="kbd">/</kbd><button class="clear" id="clear" aria-label="Clear search">×</button>
+  <div class="layout">
+    <aside class="controls" aria-label="Filters">
+      <div class="side-head">
+        <span>Filters</span>
+        <button type="button" class="reset-btn" id="reset">Reset</button>
       </div>
-      <select id="sort" aria-label="Sort"><option value="latest">Newest</option><option value="oldest">Oldest</option></select>
-    </div>
-    <div class="filters">
-      <div class="seg" id="cats"><button class="on" data-v="all">All</button><button data-v="tech">Tech</button><button data-v="non-tech">Non-Tech</button></div>
-      <div class="pills" id="locs"><button class="pill on" data-v="all">Everywhere</button><button class="pill" data-v="india">India</button><button class="pill" data-v="apac">APAC</button><button class="pill" data-v="global">Worldwide</button></div>
-    </div>
-  </div>
+      <div class="row">
+        <div class="f-group">
+          <span class="f-label">Search</span>
+          <div class="search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="q" type="search" placeholder="Roles or companies" autocomplete="off" />
+            <kbd id="kbd">/</kbd><button type="button" class="clear" id="clear" aria-label="Clear search">×</button>
+          </div>
+        </div>
+        <div class="f-group">
+          <span class="f-label">Sort</span>
+          <div class="seg seg-sort" id="sortSeg" role="group" aria-label="Sort"><span class="seg-thumb" aria-hidden="true"></span><button type="button" class="on" data-v="latest">Newest</button><button type="button" data-v="oldest">Oldest</button></div>
+        </div>
+      </div>
+      <div class="filters">
+        <div class="f-group">
+          <span class="f-label">Category</span>
+          <div class="seg" id="cats" role="group" aria-label="Category"><span class="seg-thumb" aria-hidden="true"></span><button type="button" class="on" data-v="all">All</button><button type="button" data-v="tech">Tech</button><button type="button" data-v="non-tech">Non-Tech</button></div>
+        </div>
+        <div class="f-group">
+          <span class="f-label">Location</span>
+          <div class="pills" id="locs" role="group" aria-label="Location"><span class="pill-thumb" aria-hidden="true"></span><button type="button" class="pill on" data-v="all">Everywhere</button><button type="button" class="pill" data-v="india">India</button><button type="button" class="pill" data-v="apac">APAC</button><button type="button" class="pill" data-v="global">Worldwide</button></div>
+        </div>
+      </div>
+      <div class="side-meta"><span id="showing">Loading…</span></div>
+    </aside>
 
-  <div id="list" aria-live="polite"></div>
-  <button class="more" id="more" style="display:none">Show more jobs</button>
+    <section class="results" aria-label="Job listings">
+      <div id="list" aria-live="polite"></div>
+      <button type="button" class="more" id="more" style="display:none">Show more jobs</button>
+    </section>
+  </div>
 </main>
 
 <footer>
-  Listings come from company career pages on Greenhouse, Lever and Ashby, plus
-  <a href="https://remotive.com" target="_blank" rel="noopener">Remotive</a> and
-  <a href="https://himalayas.app" target="_blank" rel="noopener">Himalayas</a>. Jobs sourced from them link back to the original listing.
+  Listings come from company career pages on Greenhouse, Lever, Ashby, SmartRecruiters and Workable, plus
+  <a href="https://remotive.com" target="_blank" rel="noopener">Remotive</a>,
+  <a href="https://himalayas.app" target="_blank" rel="noopener">Himalayas</a>,
+  <a href="https://jobicy.com" target="_blank" rel="noopener">Jobicy</a> and
+  <a href="https://remoteok.com" target="_blank" rel="noopener">Remote OK</a>. Jobs sourced from them link back to the original listing.
   Always confirm remote and location details on the employer's page before you apply.
 </footer>
 
@@ -130,21 +441,23 @@ let jobs = [], cat = "all", loc = "all", query = "", sort = "latest", shown = PA
 const $ = id => document.getElementById(id);
 const list = $("list");
 
-const TECH = /\b(engineer(ing)?|developer|architect|devops|sre|qa|sdet|ml|ai|machine learning|data (scientist|engineer|analyst)|analyst, data|backend|frontend|full[- ]?stack|cloud|security|cybersecurity|mobile|ios|android|product manager|designer|ux|ui)\b/i;
-const SUPPORT = /\b(support|customer|success|specialist)\b/i;
-const INDIA = /\b(india|bengaluru|bangalore|gurgaon|gurugram|delhi|ncr|noida|mumbai|pune|hyderabad|chennai|kolkata|ahmedabad|kochi|jaipur|indore|chandigarh)\b/i;
-const APAC = /\b(apac|asia|singapore|australia|japan|philippines|malaysia|indonesia|vietnam|thailand|new zealand)\b/i;
+const WORLDWIDE_TAG = "Worldwide - verify eligibility";
+const NON_TECH = /(?<![A-Za-z0-9])(?:support|service desk|help ?desk|customer success|customer service|ai\s+trainer|ai\s+training|ai\s+evaluator|ai\s+evaluation|ai\s+note\s+evaluation|ai\s+feedback|ai\s+video\s+performance|ai\s+performance\s+evaluator|language\s+evaluator|content\s+evaluator|data\s+annotat\w*|subject\s+matter\s+expert|sme|physician|clinical|doctor|nurse|pharmacist|musicolog\w*|music\s+producer|film,\s*theatre|animation|audio\s+engineer|sound\s+engineer|broadcast\s+engineer|piping|electrical\s+engineer|mechanical\s+(?:cad|engineer)|civil\s+engineer|structural\s+engineer|hvac|freecad|cad\s+engineer|area\s+service\s+engineer|dealer\s+operations|sales\s+engineer|partner\s+sales|pre[- ]?sales|solutions?\s+consultant|customer\s+success\s+solution|payroll|hr|human\s+resources|people\s+operations|recruiter|talent\s+(?:advisor|acquisition)|legal|lawyer|attorney|compliance|tax|accounting|accountant|auditing|auditor|financial\s+management|finance\s+manager|actuarial|marketing|growth\s+marketing|product\s+marketing|product\s+strategy|copywriter|curriculum|instructional\s+designer|corporate\s+designer|aesthetics\s+specialist|vendor|onboarding|procurement|supply\s+chain|logistics|territory|field\s+(?:sales|service)|account\s+executive|account\s+manager|business\s+development|bdr|sdr|buyer\s*[–—-]\s*product\s+discovery)(?![A-Za-z0-9])/i;
+const TECH = /(?<![A-Za-z0-9])(?:software|backend|back-end|frontend|front-end|full[- ]?stack|web\s+developer|mobile\s+(?:engineer|developer)|ios\s+(?:engineer|developer)|android\s+(?:engineer|developer)|devops|devsecops|sre|site\s+reliability|mlops|platform\s+engineer|infrastructure\s+(?:it\s+)?(?:network\s+|database\s+|systems?\s+)?engineer|cloud\s+engineer|systems?\s+engineer|network\s+engineer|it\s+systems?\s+engineer|implementation\s+engineer|integration\s+(?:engineer|developer)|forward[- ]?deploy(?:ed|ment)\s+engineer|automation\s+engineer|aqa\s+engineer|qa\s+engineer|qa\s+automation|sdet|quality\s+assurance\s+engineer|solutions?\s+architect|technical\s+architect|enterprise\s+architect|cloud\s+architect|data\s+architect|software\s+architect|architect|engineering\s+manager|staff\s+engineer|principal\s+engineer|lead\s+engineer|chief\s+technology\s+officer|cto|vp\s+(?:of\s+)?engineering|developer|programmer|sr\s+programmer\s+analyst|machine\s+learning|deep\s+learning|computer\s+vision|applied\s+scientist|ai\s*(?:\/\s*ml\s*)?(?:engineer|developer|researcher|scientist|architect|platform|infrastructure|safety|applications?)|ml\s+(?:engineer|developer|researcher|scientist|architect)|cyber\s?security|infosec|information\s+security|security\s+(?:engineer|analyst|architect|researcher|operations|lead)|appsec|soc\s+analyst|pen(?:etration)?\s*test\w*|threat\s+(?:detection|intelligence|hunter)|data\s+(?:scientist|science|engineer|analyst|analytics|modeler|modeling|lead|platform)|analytics\s+engineer|bi\s+analyst|business\s+intelligence|cognos|it\s+business\s+analyst|test\s+data\s+management|dba|database\s+(?:administrator|engineer|consultant)|oracle\s+database|sql\s+server\s+dba|salesforce\s+(?:developer|technical\s+architect)|servicenow\s+(?:developer|technical)|mulesoft\s+(?:developer|engineer)|product\s+manager|product\s+owner|head\s+of\s+product|vp\s+(?:of\s+)?product|product\s+designer|ux|ui|interaction\s+designer|visual\s+designer|graphic\s+designer|web\s+designer|motion\s+designer|brand\s+designer|design\s+lead|designer)(?![A-Za-z0-9])/i;
+const INDIA = /(?<![A-Za-z0-9])(?:india|ind|bengaluru|bangalore|gurgaon|gurugram|delhi|ncr|noida|mumbai|pune|hyderabad|chennai|kolkata|ahmedabad|kochi|jaipur|indore|chandigarh)(?![A-Za-z0-9])/i;
+const APAC = /(?<![A-Za-z0-9])(?:apac|asia|asia[- ]pacific|south asia|southeast asia|asean|apj)(?![A-Za-z0-9])/i;
 
 function category(j) {
   const c = String(j.category || "").trim().toLowerCase();
   if (c === "tech") return "Tech";
   if (c === "non-tech" || c === "non tech" || c === "nontech") return "Non-Tech";
   const t = j.title || "";
-  if (/\btechnical support\b|\bsupport (specialist|engineer)\b/i.test(t) && SUPPORT.test(t)) return "Non-Tech";
+  if (NON_TECH.test(t)) return "Non-Tech";
   return TECH.test(t) ? "Tech" : "Non-Tech";
 }
 function region(l) {
   if (!l) return "Global";
+  if (String(l).toLowerCase() === WORLDWIDE_TAG.toLowerCase()) return "Global";
   if (INDIA.test(l)) return "India";
   if (APAC.test(l)) return "APAC";
   return "Global";
@@ -172,27 +485,36 @@ function visible() {
   return out;
 }
 
-function render() {
+function render(animate = false) {
   const all = visible(), part = all.slice(0, shown);
   $("count").textContent = all.length.toLocaleString("en-IN") + (all.length === 1 ? " job" : " jobs");
+  const sh = $("showing");
+  if (sh) sh.textContent = all.length ? `Showing ${part.length} of ${all.length.toLocaleString("en-IN")}` : "0 matches";
+  const rst = $("reset");
+  if (rst) rst.classList.toggle("show", cat !== "all" || loc !== "all" || Boolean(query.trim()) || sort !== "latest");
   $("more").style.display = all.length > shown ? "block" : "none";
   if (!all.length) {
     list.innerHTML = '<div class="empty"><b>No jobs match these filters</b>Try a different search or switch back to Everywhere.</div>';
     return;
   }
-  list.innerHTML = part.map(j => {
+  list.innerHTML = part.map((j, idx) => {
     const a = ago(j.date), tech = j._cat === "Tech";
-    const via = j.source && j.sourceUrl ? `<span class="via">via <span>${esc(j.source)}</span></span>` : "";
-    return `<a class="job" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener noreferrer">
+    const locLabel = j._reg === "Global" ? WORLDWIDE_TAG : j._reg;
+    const via = j.source && j.sourceUrl ? `<span class="via">via ${esc(j.source)}</span>` : "<span></span>";
+    const anim = animate && idx < 14 ? ` aqua-in` : "";
+    const delay = animate && idx < 14 ? ` style="--d:${idx * 24}ms"` : "";
+    const relAttr = j.source && j.sourceUrl ? "noopener" : "noopener noreferrer";
+    return `<a class="job${anim}"${delay} href="${esc(safeUrl(j.url))}" target="_blank" rel="${relAttr}">
       <div class="main">
         <div class="title"><span class="t">${esc(j.title)}</span>${a.fresh ? '<span class="new">NEW</span>' : ""}</div>
         <div class="co">${esc(j.company)}</div>
         <div class="meta">
           <span class="b ${tech ? "tech" : "nontech"}">${j._cat}</span>
-          <span class="b loc ${j._reg.toLowerCase()}">${j._reg === "Global" ? "Worldwide" : j._reg}</span>
+          <span class="b loc ${j._reg.toLowerCase()}">${esc(locLabel)}</span>
           <span class="b rem">${remoteLabel(j.remoteType)}</span>
           <span class="when ${a.fresh ? "fresh" : ""}">${esc(a.t)}</span>
-        </div>${via}
+        </div>
+        <div class="foot-row">${via}<span class="go go-inline">Apply</span></div>
       </div>
       <span class="go">Apply</span>
     </a>`;
@@ -217,7 +539,7 @@ async function load() {
     });
     const newest = Math.max(0, ...jobs.map(j => j._ts));
     $("fresh").textContent = newest ? "Newest job posted " + ago(new Date(newest).toISOString()).t.replace(/^(\d)/, "$1") : "Updated hourly";
-    render();
+    render(true);
   } catch (e) {
     $("count").textContent = "Offline";
     $("fresh").textContent = "Could not load jobs";
@@ -225,27 +547,105 @@ async function load() {
   }
 }
 
-function group(id, cb) {
-  const btns = [...document.querySelectorAll("#" + id + " button")];
-  btns.forEach(b => b.addEventListener("click", () => {
+function spawnRipple(el, e) {
+  const r = el.getBoundingClientRect();
+  const size = Math.max(r.width, r.height) * 1.15;
+  const x = (e && e.clientX ? e.clientX - r.left : r.width / 2);
+  const y = (e && e.clientY ? e.clientY - r.top : r.height / 2);
+  const sp = document.createElement("span");
+  sp.className = "ripple";
+  sp.style.width = sp.style.height = size + "px";
+  sp.style.left = x + "px";
+  sp.style.top = y + "px";
+  el.appendChild(sp);
+  sp.addEventListener("animationend", () => sp.remove(), { once: true });
+}
+
+function moveThumb(container, activeBtn, animate = true) {
+  const thumb = container.querySelector(".seg-thumb, .pill-thumb");
+  if (!thumb || !activeBtn) return;
+  const isPill = thumb.classList.contains("pill-thumb");
+  if (!animate) thumb.style.transition = "none";
+  if (isPill) {
+    thumb.style.width = activeBtn.offsetWidth + "px";
+    thumb.style.height = activeBtn.offsetHeight + "px";
+    thumb.style.transform = `translate3d(${activeBtn.offsetLeft}px, ${activeBtn.offsetTop}px, 0)`;
+  } else {
+    thumb.style.width = activeBtn.offsetWidth + "px";
+    thumb.style.transform = `translate3d(${activeBtn.offsetLeft}px, 0, 0)`;
+  }
+  if (!animate) {
+    thumb.offsetHeight; // force reflow before restoring transition
+    thumb.style.transition = "";
+    return;
+  }
+  thumb.classList.remove("is-flowing");
+  void thumb.offsetWidth;
+  thumb.classList.add("is-flowing");
+  clearTimeout(thumb._ft);
+  thumb._ft = setTimeout(() => thumb.classList.remove("is-flowing"), 460);
+}
+
+const thumbSyncers = [];
+function group(id, cb, resetShown = true) {
+  const box = $(id);
+  const btns = [...box.querySelectorAll("button")];
+  const sync = (animate = false) => moveThumb(box, box.querySelector("button.on") || btns[0], animate);
+  thumbSyncers.push(sync);
+  btns.forEach(b => b.addEventListener("click", e => {
+    spawnRipple(b, e);
+    if (b.classList.contains("on")) return;
     btns.forEach(x => x.classList.remove("on")); b.classList.add("on");
-    cb(b.dataset.v); shown = PAGE; render();
+    moveThumb(box, b, true);
+    cb(b.dataset.v); if (resetShown) shown = PAGE; render(true);
   }));
 }
 
 addEventListener("DOMContentLoaded", () => {
   const root = document.documentElement, tb = $("theme");
-  const setTheme = t => { t === "light" ? root.setAttribute("data-theme", "light") : root.removeAttribute("data-theme"); tb.textContent = t === "light" ? "☀" : "☾"; };
-  setTheme(matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
-  tb.addEventListener("click", () => setTheme(root.getAttribute("data-theme") === "light" ? "dark" : "light"));
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+  const setTheme = t => {
+    t === "light" ? root.setAttribute("data-theme", "light") : root.removeAttribute("data-theme");
+    tb.textContent = t === "light" ? "☀" : "☾";
+    if (metaTheme) metaTheme.setAttribute("content", t === "light" ? "#f2f2f7" : "#050508");
+  };
+  let savedTheme = null;
+  try { savedTheme = localStorage.getItem("remotein-theme"); } catch (_) {}
+  setTheme(savedTheme || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+  tb.addEventListener("click", e => {
+    spawnRipple(tb, e);
+    tb.classList.remove("spin"); void tb.offsetWidth; tb.classList.add("spin");
+    const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+    setTheme(next);
+    try { localStorage.setItem("remotein-theme", next); } catch (_) {}
+  });
 
-  group("cats", v => cat = v);
-  group("locs", v => loc = v);
+  group("sortSeg", v => sort = v, false);
+  group("cats", v => cat = v, true);
+  group("locs", v => loc = v, true);
+
+  const syncAll = () => thumbSyncers.forEach(fn => fn(false));
+  requestAnimationFrame(syncAll);
+  addEventListener("resize", syncAll);
+  if (typeof ResizeObserver !== "undefined") {
+    const ro = new ResizeObserver(syncAll);
+    ["sortSeg", "cats", "locs"].forEach(id => ro.observe($(id)));
+  }
+
   const q = $("q"), clear = $("clear"), kbd = $("kbd");
-  q.addEventListener("input", e => { query = e.target.value; clear.style.display = query ? "block" : "none"; kbd.style.display = query ? "none" : "block"; shown = PAGE; render(); });
-  clear.addEventListener("click", () => { q.value = ""; query = ""; clear.style.display = "none"; kbd.style.display = "block"; render(); q.focus(); });
-  $("sort").addEventListener("change", e => { sort = e.target.value; render(); });
-  $("more").addEventListener("click", () => { shown += PAGE; render(); });
+  q.addEventListener("input", e => { query = e.target.value; clear.style.display = query ? "block" : "none"; kbd.style.display = query ? "none" : "block"; shown = PAGE; render(false); });
+  clear.addEventListener("click", () => { q.value = ""; query = ""; clear.style.display = "none"; kbd.style.display = "block"; shown = PAGE; render(true); q.focus(); });
+  $("reset").addEventListener("click", e => {
+    spawnRipple(e.currentTarget, e);
+    cat = "all"; loc = "all"; query = ""; sort = "latest"; shown = PAGE;
+    q.value = ""; clear.style.display = "none"; kbd.style.display = "block";
+    document.querySelectorAll("#sortSeg button").forEach(x => x.classList.toggle("on", x.dataset.v === "latest"));
+    document.querySelectorAll("#cats button").forEach(x => x.classList.toggle("on", x.dataset.v === "all"));
+    document.querySelectorAll("#locs button").forEach(x => x.classList.toggle("on", x.dataset.v === "all"));
+    thumbSyncers.forEach(fn => fn(true));
+    render(true);
+  });
+  $("more").addEventListener("click", e => { spawnRipple(e.currentTarget, e); shown += PAGE; render(false); });
   addEventListener("keydown", e => { if (e.key === "/" && document.activeElement !== q) { e.preventDefault(); q.focus(); } });
 
   list.addEventListener("pointermove", e => {
