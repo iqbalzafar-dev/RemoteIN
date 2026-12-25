@@ -23,7 +23,7 @@ import sys
 import time
 from collections import Counter
 from datetime import datetime, timedelta, timezone
-from urllib.parse import urlparse
+from urllib.parse import urlparse, parse_qsl, urlencode, urlunparse
 from urllib.robotparser import RobotFileParser
 
 import aiohttp
@@ -45,12 +45,18 @@ CONFIG = {
     # False: single APAC countries (Singapore, Australia...) are NOT accepted unless India
     # is also listed. True: they are accepted and tagged APAC.
     "ALLOW_APAC_COUNTRIES": False,
+    "RULES_VERSION": 3,
+    "WORLDWIDE_TAG": "Worldwide - verify eligibility",
     # Refresh intervals (hours)
-    "BOARD_INTERVAL_HOURS": {"default": 3, "workday": 6},
+    "BOARD_INTERVAL_HOURS": {"default": 3, "workday": 6, "smartrecruiters": 6, "workable": 6},
     "REMOTIVE_INTERVAL_HOURS": 6,        # Remotive allows ~4 fetches/day
     "HIMALAYAS_INTERVAL_HOURS": 24,      # Himalayas refreshes its data every 24h
+    "JOBICY_INTERVAL_HOURS": 6,
+    "REMOTEOK_INTERVAL_HOURS": 6,
     "MIN_BATCH": 40,                     # min boards refreshed per run (besides never-fetched)
     "HIMALAYAS_MAX_PAGES": 25,
+    "SMARTRECRUITERS_MAX_PAGES": 4,
+    "SMARTRECRUITERS_MAX_DETAILS": 50,
     "WORKDAY_MAX_PAGES": 10,
     "WORKDAY_MAX_DETAILS": 60,
     # Added in memory on every run (not written to companies.json)
@@ -111,16 +117,21 @@ def clean_text(raw, limit=25000):
     return re.sub(r"\s+", " ", t).strip().lower()[:limit]
 
 
+def wb_re(pattern):
+    """Word-boundary regex that also treats '_' as a separator (fixes e.g. 'Engineer_LEVEL')."""
+    return re.compile(r"(?<![A-Za-z0-9])(?:" + pattern + r")(?![A-Za-z0-9])", re.I)
+
+
 def term_re(terms):
     parts = [r"[\s\-]+".join(re.escape(w) for w in t.split()) for t in terms]
-    return r"\b(?:" + "|".join(parts) + r")\b"
+    return r"(?<![A-Za-z0-9])(?:" + "|".join(parts) + r")(?![A-Za-z0-9])"
 
 
 # ==============================================================================
 # 3. ELIGIBILITY RULES
 # ==============================================================================
 INDIA_TERMS = [
-    "india", "bangalore", "bengaluru", "gurgaon", "gurugram", "delhi", "new delhi", "ncr",
+    "india", "ind", "bangalore", "bengaluru", "gurgaon", "gurugram", "delhi", "new delhi", "ncr",
     "noida", "greater noida", "mumbai", "navi mumbai", "thane", "hyderabad", "secunderabad",
     "pune", "chennai", "kolkata", "ahmedabad", "kochi", "cochin", "chandigarh", "mohali",
     "indore", "jaipur", "coimbatore", "trivandrum", "thiruvananthapuram", "lucknow",
@@ -128,8 +139,9 @@ INDIA_TERMS = [
 ]
 APAC_REGION_TERMS = ["apac", "asia pacific", "asia-pacific", "asia", "south asia", "southeast asia",
                      "south-east asia", "asean", "apj"]
-APAC_COUNTRY_TERMS = ["singapore", "australia", "new zealand", "philippines", "malaysia", "indonesia",
-                      "vietnam", "thailand", "japan", "korea", "hong kong", "taiwan", "sri lanka",
+APAC_COUNTRY_TERMS = ["singapore", "australia", "aus", "new zealand", "melbourne", "sydney",
+                      "philippines", "malaysia", "indonesia", "vietnam", "thailand", "japan",
+                      "tokyo", "korea", "south korea", "seoul", "hong kong", "taiwan", "sri lanka",
                       "bangladesh", "nepal"]
 WORLD_TERMS = ["worldwide", "anywhere", "global", "work from anywhere", "anywhere in the world",
                "any location", "international"]
@@ -137,11 +149,12 @@ OTHER_TERMS = [
     "us", "usa", "u.s.", "u.s.a.", "united states", "america", "americas", "north america",
     "uk", "u.k.", "united kingdom", "england", "scotland", "wales", "ireland", "canada",
     "mexico", "brazil", "argentina", "colombia", "chile", "peru", "latam", "latin america",
-    "emea", "europe", "eu", "germany", "france", "spain", "italy", "portugal", "netherlands",
-    "belgium", "switzerland", "austria", "poland", "czech", "czechia", "romania", "bulgaria",
-    "hungary", "greece", "sweden", "norway", "denmark", "finland", "estonia", "latvia",
-    "lithuania", "ukraine", "serbia", "croatia", "turkey", "israel", "uae", "dubai", "saudi",
-    "egypt", "nigeria", "kenya", "south africa", "virgin islands", "puerto rico", "guam",
+    "emea", "mena", "europe", "eu", "germany", "france", "spain", "italy", "portugal",
+    "netherlands", "belgium", "switzerland", "austria", "poland", "czech", "czechia",
+    "romania", "bulgaria", "hungary", "greece", "sweden", "norway", "denmark", "finland",
+    "estonia", "latvia", "lithuania", "ukraine", "serbia", "croatia", "turkey", "israel",
+    "uae", "dubai", "saudi", "egypt", "nigeria", "kenya", "south africa", "virgin islands",
+    "puerto rico", "guam",
 ]
 
 INDIA_RE = re.compile(term_re(INDIA_TERMS), re.I)
@@ -150,10 +163,56 @@ APAC_COUNTRY_RE = re.compile(term_re(APAC_COUNTRY_TERMS), re.I)
 WORLD_RE = re.compile(term_re(WORLD_TERMS), re.I)
 OTHER_RE = re.compile(term_re(OTHER_TERMS), re.I)
 
-# Hybrid / office signals in location or title (always a reject)
+# Remove exclusion phrases like "(except US)" or "excluding United States" before OTHER_RE
+EXCEPT_CLAUSE_RE = re.compile(
+    r"\b(?:except|excluding|exclude|other than|not in|outside)\b[^;)\]]*", re.I
+)
+
+# Explicit non-India region locks in job titles (only checked when India/APAC isn't in title)
+TITLE_NON_INDIA_RE = wb_re(
+    r"(?:[-–—|,(]\s*|\b(?:in|for|based in)\s+)(?:"
+    r"mena|emea|latam|latin america|north america|south america|americas|"
+    r"us\s*(?:&|/|and)\s*canada|united states|usa|u\.s\.a\.|uk\s*(?:only|&|/|and)|"
+    r"europe(?:\s+only)?|eu\s+only|canada\s+only|germany|france|spain|brazil|mexico|"
+    r"nigeria|kenya|south africa|egypt|uae|dubai|saudi arabia|pratham usa|"
+    r"melbourne|sydney|australia|aus|south korea|korea|japan|tokyo|singapore"
+    r")\b"
+)
+# Also catch trailing " - North America" or "(US & Canada)" without trailing punctuation issues
+TITLE_EXPLICIT_REGION_RE = wb_re(
+    r"mena|emea|latam|north america|south america|us\s*(?:&|/|and)\s*canada|"
+    r"pratham usa|melbourne|sydney|korea|south korea|japan|tokyo"
+)
+TITLE_INDIA_HINT_RE = wb_re(
+    r"india|ind|bengaluru|bangalore|gurgaon|gurugram|delhi|ncr|noida|mumbai|"
+    r"pune|hyderabad|chennai|kolkata|ahmedabad|kochi|jaipur|indore|chandigarh|apac|asia"
+)
+
+# Hybrid / office / field signals in location or title (always a reject)
 HYBRID_LOC_RE = re.compile(
     term_re(["hybrid", "onsite", "on-site", "on site", "wfo", "in-office", "in office",
-             "work from office", "office based", "office-based"]), re.I)
+             "work from office", "office based", "office-based", "non-remote", "non remote"]), re.I)
+FIELD_TITLE_RE = wb_re(
+    r"territory\s+(?:sales|business|manager|officer|rep)|"
+    r"area\s+service\s+engineer|"
+    r"field\s+(?:sales|service|engineer|rep|technician|officer)|"
+    r"on[- ]?ground|door[- ]?to[- ]?door|retail\s+sales|store\s+manager|branch\s+manager|"
+    r"site\s+supervisor|offshore[)\s]*[-–—]?\s*(?:piping|cad|drilling|rig|marine)"
+)
+
+# Negation guards so "not remote" / "India not eligible" do not pass
+NEG_REMOTE_RE = re.compile(
+    r"\b(?:not\s+(?:a\s+|fully\s+|100%\s+)?remote|no\s+remote\s+(?:work|option|role|position|flexibility)|"
+    r"non[- ]?remote|cannot\s+work\s+remotely|unable\s+to\s+work\s+remotely|"
+    r"not\s+(?:eligible|open|available)\s+for\s+remote|"
+    r"remote\s+(?:work\s+)?is\s+not\s+(?:available|offered|possible|an\s+option)|"
+    r"not\s+(?:a\s+)?wfh|no\s+wfh)\b", re.I
+)
+NEG_INDIA_RE = re.compile(
+    r"\bindia\b[^.\n]{0,35}\b(?:not\s+eligible|ineligible|excluded|not\s+supported|not\s+accepted)\b|"
+    r"\b(?:not\s+hiring|not\s+open|not\s+available|not\s+eligible|cannot\s+hire|unable\s+to\s+hire|"
+    r"excluding|exclude[sd]?)\b[^.\n]{0,35}\bindia\b", re.I
+)
 
 # Hybrid / office signals in descriptions (strong phrases only, to avoid false rejects)
 HYBRID_DESC = [re.compile(p, re.I) for p in [
@@ -166,7 +225,7 @@ HYBRID_DESC = [re.compile(p, re.I) for p in [
     r"\b(?:required|expected|must|need) to (?:work|be|come) (?:from|in|at|into) (?:the |our |a )?(?:office|on-?site)",
     r"\bwork from (?:the )?office\b",
     r"\bwfo\b",
-    r"\boccasional(?:ly)?\b[^.]{0,30}\b(?:office|on-?site)\b",
+    r"\boccasional(?:ly)?\b[^.]{0,30}\b(?:in|at|visit|attend)\b[^.]{0,20}\b(?:office|on-?site)\b",
 ]]
 
 # Remote signals
@@ -198,35 +257,127 @@ ELIG_WORLD_RE = re.compile(
     r"\b(?:hire|hiring|candidates?|applicants?|team) (?:from )?(?:anywhere|worldwide|globally)\b|"
     r"\bglobal(?:ly)? remote\b", re.I)
 
-TECH_TITLE_RE = re.compile(
-    r"\b(?:engineers?|engineering|developers?|software|architects?|devops|sre|qa|sdet|ml|ai|"
-    r"machine learning|data scientists?|data engineers?|data analysts?|data analytics|analytics engineers?|"
-    r"backend|back-end|frontend|front-end|full[- ]?stack|cloud|security|cybersecurity|infosec|"
-    r"mobile|ios|android|product managers?|designers?|ux|ui)\b", re.I)
-SUPPORT_TITLE_RE = re.compile(r"\bsupport\b", re.I)
-HARD_TECH_RE = re.compile(r"\b(?:software|backend|frontend|platform|devops|sre|machine learning)\b", re.I)
+# Category rules:
+# 1) Explicit Non-Tech overrides run FIRST (Support incl. Technical Support, AI trainer/evaluator,
+#    SMEs, physicians/clinical, music/audio, HR/payroll/legal/tax/finance/ops/sales/marketing/etc.)
+# 2) Tech matches software/IT engineering, AI/ML, cybersecurity, data, Product Manager, Designer.
+# 3) Everything else defaults to Non-Tech.
+NON_TECH_OVERRIDE_RE = wb_re(
+    r"support|service desk|help ?desk|customer success|customer service|"
+    r"ai\s+trainer|ai\s+training|ai\s+evaluator|ai\s+evaluation|ai\s+note\s+evaluation|"
+    r"ai\s+feedback|ai\s+video\s+performance|ai\s+performance\s+evaluator|"
+    r"language\s+evaluator|content\s+evaluator|data\s+annotat\w*|"
+    r"subject\s+matter\s+expert|sme|"
+    r"physician|clinical|doctor|nurse|pharmacist|musicolog\w*|music\s+producer|"
+    r"film,\s*theatre|animation|"
+    r"audio\s+engineer|sound\s+engineer|broadcast\s+engineer|"
+    r"piping|electrical\s+engineer|mechanical\s+(?:cad|engineer)|civil\s+engineer|"
+    r"structural\s+engineer|hvac|freecad|cad\s+engineer|area\s+service\s+engineer|"
+    r"dealer\s+operations|sales\s+engineer|partner\s+sales|pre[- ]?sales|solutions?\s+consultant|"
+    r"customer\s+success\s+solution|"
+    r"payroll|hr\b|human\s+resources|people\s+operations|recruiter|talent\s+(?:advisor|acquisition)|"
+    r"legal|lawyer|attorney|compliance|tax|accounting|accountant|auditing|auditor|"
+    r"financial\s+management|finance\s+manager|actuarial|"
+    r"marketing|growth\s+marketing|product\s+marketing|product\s+strategy|copywriter|"
+    r"curriculum|instructional\s+designer|corporate\s+designer|aesthetics\s+specialist|"
+    r"vendor|onboarding|procurement|supply\s+chain|logistics|territory|field\s+(?:sales|service)|"
+    r"account\s+executive|account\s+manager|business\s+development|bdr|sdr|"
+    r"buyer\s*[–—-]\s*product\s+discovery"
+)
+
+TECH_TITLE_RE = wb_re(
+    r"software|backend|back-end|frontend|front-end|full[- ]?stack|web\s+developer|"
+    r"mobile\s+(?:engineer|developer)|ios\s+(?:engineer|developer)|android\s+(?:engineer|developer)|"
+    r"devops|devsecops|sre|site\s+reliability|mlops|"
+    r"platform\s+engineer|infrastructure\s+(?:it\s+)?(?:network\s+|database\s+|systems?\s+)?engineer|"
+    r"cloud\s+engineer|systems?\s+engineer|network\s+engineer|it\s+systems?\s+engineer|"
+    r"implementation\s+engineer|integration\s+(?:engineer|developer)|"
+    r"forward[- ]?deploy(?:ed|ment)\s+engineer|automation\s+engineer|aqa\s+engineer|"
+    r"qa\s+engineer|qa\s+automation|sdet|quality\s+assurance\s+engineer|"
+    r"solutions?\s+architect|technical\s+architect|enterprise\s+architect|cloud\s+architect|"
+    r"data\s+architect|software\s+architect|architect|"
+    r"engineering\s+manager|staff\s+engineer|principal\s+engineer|lead\s+engineer|"
+    r"chief\s+technology\s+officer|cto|vp\s+(?:of\s+)?engineering|"
+    r"developer|programmer|sr\s+programmer\s+analyst|"
+    r"machine\s+learning|deep\s+learning|computer\s+vision|applied\s+scientist|"
+    r"ai\s*(?:/\s*ml\s*)?(?:engineer|developer|researcher|scientist|architect|platform|infrastructure|safety|applications?)|"
+    r"ml\s+(?:engineer|developer|researcher|scientist|architect)|"
+    r"cyber\s?security|infosec|information\s+security|"
+    r"security\s+(?:engineer|analyst|architect|researcher|operations|lead)|"
+    r"appsec|soc\s+analyst|pen(?:etration)?\s*test\w*|threat\s+(?:detection|intelligence|hunter)|"
+    r"data\s+(?:scientist|science|engineer|analyst|analytics|modeler|modeling|lead|platform)|"
+    r"analytics\s+engineer|bi\s+analyst|business\s+intelligence|cognos|"
+    r"it\s+business\s+analyst|test\s+data\s+management|"
+    r"dba|database\s+(?:administrator|engineer|consultant)|oracle\s+database|sql\s+server\s+dba|"
+    r"salesforce\s+(?:developer|technical\s+architect)|servicenow\s+(?:developer|technical)|"
+    r"mulesoft\s+(?:developer|engineer)|"
+    r"product\s+manager|product\s+owner|head\s+of\s+product|vp\s+(?:of\s+)?product|"
+    r"product\s+designer|ux|ui|interaction\s+designer|visual\s+designer|graphic\s+designer|"
+    r"web\s+designer|motion\s+designer|brand\s+designer|design\s+lead|designer"
+)
 
 
 def classify_role(title):
     t = title or ""
-    if SUPPORT_TITLE_RE.search(t) and not HARD_TECH_RE.search(t):
-        return "Non-Tech"          # all Support roles (incl. Technical Support) are Non-Tech
+    if NON_TECH_OVERRIDE_RE.search(t):
+        return "Non-Tech"
     return "Tech" if TECH_TITLE_RE.search(t) else "Non-Tech"
+
+
+def is_title_region_rejected(title, loc=""):
+    """Reject jobs whose title explicitly locks them to a non-India/non-APAC region."""
+    t = title or ""
+    if not t:
+        return False
+    if TITLE_INDIA_HINT_RE.search(t):
+        return False
+    if TITLE_EXPLICIT_REGION_RE.search(t):
+        return True
+    if TITLE_NON_INDIA_RE.search(t):
+        return True
+    # Catch trailing "- AUS" / "- UK" / "- US" / "- EU" when location isn't India
+    if not INDIA_RE.search(loc or ""):
+        if re.search(r"[-–—|,(]\s*(?:AUS|US|USA|UK|EU|DE|FR|CA|NL|SG|PH|NZ|JP|KR)\s*\)?\s*$", t, re.I):
+            return True
+    return False
+
+
+def is_worldwide_label(loc):
+    low = (loc or "").strip().lower()
+    if not low:
+        return True
+    return low in (
+        "worldwide", "global", "anywhere", "remote", "remote - worldwide",
+        "worldwide - verify eligibility", "remote - global", "international",
+        "work from anywhere", "any location",
+    )
+
+
+def normalize_display_location(loc):
+    if is_worldwide_label(loc):
+        return CONFIG["WORLDWIDE_TAG"]
+    return (loc or "").strip()
 
 
 def region_verdict(loc):
     """Judge ONLY the location text (never the job title)."""
     if not loc or not loc.strip():
         return "empty"
-    if INDIA_RE.search(loc):
+    if loc.strip().lower() == CONFIG["WORLDWIDE_TAG"].lower():
+        return "worldwide"
+    cleaned = EXCEPT_CLAUSE_RE.sub(" ", loc)
+    if INDIA_RE.search(cleaned):
         return "india"
-    if APAC_REGION_RE.search(loc):
-        return "apac"
-    if CONFIG["ALLOW_APAC_COUNTRIES"] and APAC_COUNTRY_RE.search(loc):
-        return "apac"
-    if OTHER_RE.search(loc):
+    # Respect ALLOW_APAC_COUNTRIES even when "Asia" or "APJ" appears alongside a single country
+    if not CONFIG["ALLOW_APAC_COUNTRIES"] and APAC_COUNTRY_RE.search(cleaned):
         return "other"
-    if WORLD_RE.search(loc):
+    if APAC_REGION_RE.search(cleaned):
+        return "apac"
+    if CONFIG["ALLOW_APAC_COUNTRIES"] and APAC_COUNTRY_RE.search(cleaned):
+        return "apac"
+    if OTHER_RE.search(cleaned):
+        return "other"
+    if WORLD_RE.search(cleaned):
         return "worldwide"
     return "unspecified"
 
@@ -237,15 +388,20 @@ def evaluate(title, loc, get_desc, remote_flag=False, nonremote_flag=False):
     ok only when the job is remote/WFH (strict, no hybrid/office) AND India/APAC/worldwide eligible.
     """
     loc = (loc or "").strip()
+    if nonremote_flag or HYBRID_LOC_RE.search(f"{loc} {title}") or FIELD_TITLE_RE.search(title or ""):
+        return False, "hybrid_or_office", None, loc
+    if is_title_region_rejected(title, loc):
+        return False, "geo_title_other_country", None, loc
+
     region = region_verdict(loc)
     if region == "other":
         return False, "geo_other_country", None, loc
-    if nonremote_flag or HYBRID_LOC_RE.search(f"{loc} {title}"):
-        return False, "hybrid_or_office", None, loc
 
     desc = get_desc() or ""
-    if desc and any(p.search(desc) for p in HYBRID_DESC):
+    if desc and (NEG_REMOTE_RE.search(desc) or any(p.search(desc) for p in HYBRID_DESC)):
         return False, "hybrid_or_office", None, loc
+    if desc and NEG_INDIA_RE.search(desc):
+        return False, "geo_other_country", None, loc
 
     display = loc
     if region in ("unspecified", "empty"):
@@ -254,9 +410,11 @@ def evaluate(title, loc, get_desc, remote_flag=False, nonremote_flag=False):
         elif ELIG_APAC_RE.search(desc):
             display = "Remote - APAC"
         elif ELIG_WORLD_RE.search(desc):
-            display = "Remote - Worldwide"
+            display = CONFIG["WORLDWIDE_TAG"]
         else:
             return False, "region_not_confirmed", None, loc
+    elif region == "worldwide":
+        display = CONFIG["WORLDWIDE_TAG"]
 
     if remote_flag or REMOTE_LOC_RE.search(f"{loc} {title}"):
         rtype = "confirmed"
@@ -518,6 +676,34 @@ async def scrape_remotive(ctx, _ident=None):
     return 200, jobs
 
 
+def parse_himalayas_location(raw_restr):
+    """
+    Himalayas /jobs/api/search returns locationRestrictions as a list of country name
+    strings (verified live), e.g. ["India"] or 100+ country names. Also tolerate dicts.
+    """
+    names, has_india = [], False
+    for r in (raw_restr or []):
+        if isinstance(r, str):
+            name = r.strip()
+            if not name:
+                continue
+            names.append(name)
+            if name.lower() in ("india", "in"):
+                has_india = True
+        elif isinstance(r, dict):
+            alpha2 = str(r.get("alpha2") or "").strip().upper()
+            name = str(r.get("name") or r.get("country") or alpha2).strip()
+            if name:
+                names.append(name)
+            if alpha2 == "IN" or name.lower() in ("india", "in"):
+                has_india = True
+    if not names:
+        return CONFIG["WORLDWIDE_TAG"]
+    if has_india:
+        return "India"
+    return ", ".join(names)
+
+
 async def scrape_himalayas(ctx, _ident=None):
     base = "https://himalayas.app/jobs/api/search"
     jobs, complete = [], False
@@ -534,13 +720,7 @@ async def scrape_himalayas(ctx, _ident=None):
             break
         for j in batch:
             title = j.get("title") or ""
-            restr = [r for r in (j.get("locationRestrictions") or []) if isinstance(r, dict)]
-            if not restr:
-                loc = "Worldwide"
-            elif any(str(r.get("alpha2", "")).upper() == "IN" for r in restr):
-                loc = "India"
-            else:
-                loc = ", ".join(str(r.get("name", "")) for r in restr)
+            loc = parse_himalayas_location(j.get("locationRestrictions"))
             ok, reason, rtype, dloc = evaluate(title, loc, lambda x=j: clean_text(x.get("description")),
                                                remote_flag=True)
             ctx.rej[f"himalayas:{reason}"] += 1
@@ -555,21 +735,190 @@ async def scrape_himalayas(ctx, _ident=None):
     return 200, jobs
 
 
-BOARD_SCRAPERS = {"greenhouse": scrape_greenhouse, "lever": scrape_lever,
-                  "ashby": scrape_ashby, "workday": scrape_workday}
+async def scrape_smartrecruiters(ctx, slug):
+    base = f"https://api.smartrecruiters.com/v1/companies/{slug}/postings"
+    items, offset, total = [], 0, None
+    for _ in range(CONFIG["SMARTRECRUITERS_MAX_PAGES"]):
+        status, data = await ctx.json("GET", base, "smartrecruiters",
+                                      params={"limit": 100, "offset": offset})
+        if status != 200 or not isinstance(data, dict):
+            if not items:
+                return status, None
+            break
+        page = data.get("content") or []
+        if not page:
+            break
+        if total is None:
+            total = data.get("totalFound") or 0
+        items += page
+        offset += len(page)
+        if total and offset >= total:
+            break
+
+    jobs, checked_details = [], 0
+    for item in items:
+        title = item.get("name") or ""
+        loc_obj = item.get("location") or {}
+        if loc_obj.get("hybrid"):
+            ctx.rej["smartrecruiters:hybrid_or_office"] += 1
+            continue
+        country = str(loc_obj.get("country") or "").strip().lower()
+        parts = [loc_obj.get("city") or "", loc_obj.get("region") or "",
+                 "India" if country == "in" else country.upper()]
+        if loc_obj.get("remote"):
+            parts.append("Remote")
+        loc = uniq_join(parts)
+        if region_verdict(loc) == "other":
+            ctx.rej["smartrecruiters:geo_other_country"] += 1
+            continue
+        detail = None
+        if item.get("ref") and checked_details < CONFIG["SMARTRECRUITERS_MAX_DETAILS"]:
+            st_d, d = await ctx.json("GET", item["ref"], "smartrecruiters")
+            checked_details += 1
+            if st_d == 200 and isinstance(d, dict):
+                detail = d
+
+        def desc(det=detail):
+            if not det:
+                return ""
+            sections = ((det.get("jobAd") or {}).get("sections")) or {}
+            return clean_text(" ".join(str((v or {}).get("text", "")) for v in sections.values() if isinstance(v, dict)))
+
+        ok, reason, rtype, dloc = evaluate(
+            title, loc, desc,
+            remote_flag=bool(loc_obj.get("remote")),
+            nonremote_flag=bool(loc_obj.get("hybrid")),
+        )
+        ctx.rej[f"smartrecruiters:{reason}"] += 1
+        if ok:
+            link = (detail or {}).get("applyUrl") or (detail or {}).get("postingUrl") or (
+                f"https://jobs.smartrecruiters.com/{slug}/{item.get('id')}"
+            )
+            comp_name = (item.get("company") or {}).get("name") or pretty_company(slug)
+            jobs.append(make_job(f"sr-{slug}-{item.get('id')}", title, comp_name, dloc,
+                                 link, parse_dt(item.get("releasedDate")), rtype))
+    return 200, jobs
+
+
+async def scrape_workable(ctx, slug):
+    url = f"https://apply.workable.com/api/v1/widget/accounts/{slug}"
+    status, data = await ctx.json("GET", url, "workable")
+    if status != 200 or not isinstance(data, dict):
+        return status, None
+    comp_name = data.get("name") or pretty_company(slug)
+    jobs = []
+    for item in data.get("jobs") or []:
+        title = item.get("title") or ""
+        parts = [item.get("city") or "", item.get("state") or "", item.get("country") or ""]
+        if item.get("telecommuting"):
+            parts.append("Remote")
+        for extra in (item.get("locations") or []):
+            if isinstance(extra, dict):
+                parts += [extra.get("city") or "", extra.get("region") or "", extra.get("country") or ""]
+        loc = uniq_join(parts)
+        ok, reason, rtype, dloc = evaluate(
+            title, loc, lambda: "",
+            remote_flag=bool(item.get("telecommuting")),
+        )
+        ctx.rej[f"workable:{reason}"] += 1
+        link = item.get("url") or item.get("application_url") or item.get("shortlink")
+        if ok and link:
+            jobs.append(make_job(f"wk-{slug}-{item.get('shortcode') or link}", title, comp_name,
+                                 dloc, link, parse_dt(item.get("published_on") or item.get("created_at")), rtype))
+    return 200, jobs
+
+
+async def scrape_jobicy(ctx, _ident=None):
+    """
+    Jobicy unified public endpoint (verified live). Terms: credit Jobicy with direct link
+    and keep apply URL pointing to the original Jobicy job URL.
+    """
+    base = "https://jobicy.com/api/jobs"
+    seen_ids, raw_jobs, got_any = set(), [], False
+    for params in ({"count": 50, "geo": "apac"}, {"count": 50}):
+        status, data = await ctx.json("GET", base, "jobicy", params=params)
+        if status != 200 or not isinstance(data, dict):
+            if not got_any:
+                return status, None
+            continue
+        got_any = True
+        for j in data.get("jobs") or []:
+            jid = j.get("id")
+            if jid and jid not in seen_ids:
+                seen_ids.add(jid)
+                raw_jobs.append(j)
+        await asyncio.sleep(0.5)
+
+    jobs = []
+    for j in raw_jobs:
+        title = j.get("jobTitle") or ""
+        loc = (j.get("jobGeo") or "").strip() or "Worldwide"
+        ok, reason, rtype, dloc = evaluate(
+            title, loc, lambda x=j: clean_text(x.get("jobDescription") or x.get("jobExcerpt")),
+            remote_flag=True,
+        )
+        ctx.rej[f"jobicy:{reason}"] += 1
+        link = j.get("url")
+        if ok and link:
+            jobs.append(make_job(f"jb-{j.get('id') or link}", title,
+                                 j.get("companyName") or "Jobicy", dloc, link,
+                                 parse_dt(j.get("pubDate")), rtype,
+                                 source="Jobicy", source_url=link))
+    return 200, jobs
+
+
+async def scrape_remoteok(ctx, _ident=None):
+    """
+    Remote OK public API (verified live). Terms: link back (follow, NO nofollow) to the
+    URL on Remote OK, mention Remote OK as source, and never use the Remote OK logo.
+    """
+    status, data = await ctx.json("GET", "https://remoteok.com/api", "remoteok")
+    if status != 200 or not isinstance(data, list):
+        return status, None
+    jobs = []
+    for j in data:
+        if not isinstance(j, dict) or not j.get("position") or "legal" in j:
+            continue
+        title = j.get("position") or ""
+        loc = (j.get("location") or "").strip() or "Worldwide"
+        ok, reason, rtype, dloc = evaluate(
+            title, loc, lambda x=j: clean_text(x.get("description")),
+            remote_flag=True,
+        )
+        ctx.rej[f"remoteok:{reason}"] += 1
+        # Must use Remote OK URL (not apply_url) per API Terms of Service
+        link = j.get("url")
+        if ok and link:
+            jobs.append(make_job(f"rok-{j.get('id') or link}", title,
+                                 j.get("company") or "Remote OK", dloc, link,
+                                 parse_dt(j.get("date") or j.get("epoch")), rtype,
+                                 source="Remote OK", source_url=link))
+    return 200, jobs
+
+
+BOARD_SCRAPERS = {
+    "greenhouse": scrape_greenhouse,
+    "lever": scrape_lever,
+    "ashby": scrape_ashby,
+    "smartrecruiters": scrape_smartrecruiters,
+    "workable": scrape_workable,
+    "workday": scrape_workday,
+}
 
 # ==============================================================================
 # 6. STATE, SCHEDULING, REGISTRY
 # ==============================================================================
 def load_state():
-    st = {"boards": {}, "sources": {}, "first_seen": {}}
+    st = {"boards": {}, "sources": {}, "first_seen": {}, "rules_version": 0}
     try:
         with open(CONFIG["STATE_FILE"], "r", encoding="utf-8") as f:
             data = json.load(f)
         if isinstance(data, dict):
-            for k in st:
+            for k in ("boards", "sources", "first_seen"):
                 if isinstance(data.get(k), dict):
                     st[k] = data[k]
+            if isinstance(data.get("rules_version"), int):
+                st["rules_version"] = data["rules_version"]
     except FileNotFoundError:
         pass
     except Exception as e:
@@ -597,7 +946,7 @@ def load_companies():
         log.error("Error loading %s: %s", CONFIG["COMPANIES_FILE"], e)
 
     out = {}
-    for ats in ("greenhouse", "lever", "ashby"):
+    for ats in ("greenhouse", "lever", "ashby", "smartrecruiters", "workable"):
         slugs = list(raw.get(ats, [])) + list(CONFIG["ENSURE_COMPANIES"].get(ats, []))
         out[ats] = sorted({str(s).strip().lower() for s in slugs if str(s).strip()})
     wd = []
@@ -688,24 +1037,73 @@ async def run_source(ctx, state, name, fn):
 # ==============================================================================
 # 7. ASSEMBLY
 # ==============================================================================
+_LEGAL_SUFFIX_RE = re.compile(
+    r"\b(?:inc\.?|ltd\.?|llc\.?|llp\.?|pvt\.?|private|limited|corp\.?|corporation|co\.?|gmbh|pte\.?)\b",
+    re.I,
+)
+
+
+def norm_url(url):
+    if not url:
+        return ""
+    try:
+        p = urlparse(url.strip())
+        q = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=False)
+             if not k.lower().startswith("utm_") and k.lower() not in ("ref", "source", "oga")]
+        path = p.path.rstrip("/")
+        return urlunparse((p.scheme.lower(), p.netloc.lower(), path, "", urlencode(sorted(q)), ""))
+    except Exception:
+        return url.strip().rstrip("/").lower()
+
+
+def norm_company_title(company, title):
+    c = _LEGAL_SUFFIX_RE.sub(" ", (company or "").lower())
+    c = re.sub(r"[^a-z0-9]+", " ", c).strip()
+    t = re.sub(r"\([^)]*remote[^)]*\)", " ", (title or "").lower())
+    t = re.sub(r"\s*\|\s*(?:global\s+)?remote.*$", "", t)
+    t = re.sub(r"[^a-z0-9]+", " ", t).strip()
+    return (c, t)
+
+
 def assemble(state, boards):
     now = now_utc()
     cutoff = now - timedelta(days=CONFIG["CUTOFF_DAYS"]) if CONFIG["CUTOFF_DAYS"] else None
     pool = []
-    for name in ("himalayas", "remotive"):
-        pool += (state["sources"].get(name) or {}).get("jobs", [])
+    # Direct company ATS boards FIRST so they win over aggregators on duplicate jobs
     for ats, ident in boards:
         pool += (state["boards"].get(f"{ats}:{ident}") or {}).get("jobs", [])
+    for name in ("remotive", "jobicy", "remoteok", "himalayas"):
+        pool += (state["sources"].get(name) or {}).get("jobs", [])
 
     seen_url, seen_key, out, first_seen = set(), set(), [], {}
+    dropped_cached = Counter()
+    dupes = 0
     for j in pool:
         url = j.get("url")
-        if not url or url in seen_url:
+        nurl = norm_url(url)
+        if not url or nurl in seen_url:
+            dupes += 1
             continue
-        key = (j["company"].lower(), j["title"].lower(), j["location"].lower())
+        title = (j.get("title") or "").strip()
+        loc = normalize_display_location(j.get("location") or "")
+        # Re-check cached jobs against current title/region/field/category rules
+        if HYBRID_LOC_RE.search(f"{loc} {title}") or FIELD_TITLE_RE.search(title):
+            dropped_cached["hybrid_or_field"] += 1
+            continue
+        if is_title_region_rejected(title, loc):
+            dropped_cached["geo_title_other_country"] += 1
+            continue
+        reg = region_verdict(loc)
+        if reg == "other":
+            dropped_cached["geo_other_country"] += 1
+            continue
+        if reg == "worldwide":
+            loc = CONFIG["WORLDWIDE_TAG"]
+        key = norm_company_title(j.get("company"), title)
         if key in seen_key:
+            dupes += 1
             continue
-        seen_url.add(url)
+        seen_url.add(nurl)
         seen_key.add(key)
         fs = state["first_seen"].get(url) or iso(now)
         first_seen[url] = fs
@@ -716,8 +1114,15 @@ def assemble(state, boards):
         if cutoff and date_dt < cutoff:
             continue
         rec = {k: v for k, v in j.items() if k != "posted"}
+        rec["title"] = title
+        rec["location"] = loc
+        rec["category"] = classify_role(title)
         rec["date"] = rec["dateAdded"] = iso(date_dt)
         out.append(rec)
+    if dropped_cached:
+        log.info("Re-check dropped from cache: %s", ", ".join(f"{k}={v}" for k, v in sorted(dropped_cached.items())))
+    if dupes:
+        log.info("Removed %d duplicate entries", dupes)
     out.sort(key=lambda r: r["date"], reverse=True)
     state["first_seen"] = first_seen
     return out
@@ -748,7 +1153,7 @@ async def main():
     cfg = load_companies()
     state = load_state()
 
-    boards = [(a, s) for a in ("greenhouse", "lever", "ashby") for s in cfg[a]]
+    boards = [(a, s) for a in ("greenhouse", "lever", "ashby", "smartrecruiters", "workable") for s in cfg[a]]
     wd_map = {}
     for c in cfg["workday"]:
         key = f"{c['tenant']}.{c['dc']}.{c['site']}"
@@ -760,11 +1165,19 @@ async def main():
         ctx = Ctx(session, started + CONFIG["RUN_BUDGET_SECONDS"])
         ctx.wd_map = wd_map
 
+        rules_changed = state.get("rules_version", 0) < CONFIG["RULES_VERSION"]
+        if rules_changed:
+            log.info("RULES_VERSION updated (%s -> %s): refreshing sources (cooldowns respected)",
+                     state.get("rules_version", 0), CONFIG["RULES_VERSION"])
         tasks = []
-        if is_due(state["sources"].get("himalayas"), CONFIG["HIMALAYAS_INTERVAL_HOURS"], now, force):
+        if is_due(state["sources"].get("himalayas"), CONFIG["HIMALAYAS_INTERVAL_HOURS"], now, force or rules_changed):
             tasks.append(run_source(ctx, state, "himalayas", scrape_himalayas))
-        if is_due(state["sources"].get("remotive"), CONFIG["REMOTIVE_INTERVAL_HOURS"], now, force):
+        if is_due(state["sources"].get("remotive"), CONFIG["REMOTIVE_INTERVAL_HOURS"], now, force or rules_changed):
             tasks.append(run_source(ctx, state, "remotive", scrape_remotive))
+        if is_due(state["sources"].get("jobicy"), CONFIG["JOBICY_INTERVAL_HOURS"], now, force or rules_changed):
+            tasks.append(run_source(ctx, state, "jobicy", scrape_jobicy))
+        if is_due(state["sources"].get("remoteok"), CONFIG["REMOTEOK_INTERVAL_HOURS"], now, force or rules_changed):
+            tasks.append(run_source(ctx, state, "remoteok", scrape_remoteok))
 
         batch = pick_boards(state, boards, now, force)
         log.info("Boards: %d registered, %d due this run%s", len(boards), len(batch),
@@ -776,6 +1189,7 @@ async def main():
     state["boards"] = {k: v for k, v in state["boards"].items() if k in live}
 
     jobs = assemble(state, boards)
+    state["rules_version"] = CONFIG["RULES_VERSION"]
     write_json(CONFIG["JOBS_FILE"], jobs, indent=1)
     write_json(CONFIG["STATE_FILE"], state)
     log_summary(ctx, jobs, started)
