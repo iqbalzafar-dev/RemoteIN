@@ -6338,6 +6338,17 @@
   "dateAdded": "2026-12-17T22:29:01+00:00"
  },
  {
+  "id": "gh-twilio-8486142",
+  "title": "Technical Support Engineer 2",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142",
+  "date": "2026-12-16T10:43:24+00:00",
+  "dateAdded": "2026-12-16T10:43:24+00:00"
+ },
+ {
   "id": "ab-elevenlabs-6b5a902d-49ea-4fa9-ab67-d6e88c361695",
   "title": "Deployment Strategist Lead - India",
   "company": "Elevenlabs",
@@ -6610,17 +6621,6 @@
   "url": "https://jobs.lever.co/gohighlevel/fa30a2e2-5813-4295-b3a7-450b6c852ec5",
   "date": "2026-12-02T14:41:01+00:00",
   "dateAdded": "2026-12-02T14:41:01+00:00"
- },
- {
-  "id": "gh-twilio-8414242",
-  "title": "Technical Support Engineer 2",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
-  "date": "2026-12-02T01:50:39+00:00",
-  "dateAdded": "2026-12-02T01:50:39+00:00"
  },
  {
   "id": "ab-supabase-d0d03493-8266-4cbc-ae78-cef4195e171d",
@@ -8320,7 +8320,7 @@
  },
  {
   "id": "gh-databricks-8503068002",
-  "title": "Manager, FDE (Forward Deployed Engineering)",
+  "title": "Manager - FDE (Forward Deployed Engineering)",
   "company": "Databricks",
   "location": "Remote - India; Karnataka, India",
   "category": "Non-Tech",
