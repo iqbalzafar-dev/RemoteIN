@@ -1,5 +1,18 @@
 [
  {
+  "id": "jb-172367",
+  "title": "Workforce Management - Real Time Analyst",
+  "company": "Clipboard",
+  "location": "APAC",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobicy.com/jobs/172367-workforce-management-real-time-analyst-4",
+  "source": "Jobicy",
+  "sourceUrl": "https://jobicy.com/jobs/172367-workforce-management-real-time-analyst-4",
+  "date": "2026-12-28T03:55:34+00:00",
+  "dateAdded": "2026-12-28T03:55:34+00:00"
+ },
+ {
   "id": "hm-https://himalayas.app/companies/rapiddev/jobs/sales-engineer",
   "title": "Sales Engineer",
   "company": "RapidDev",
@@ -221,32 +234,6 @@
   "dateAdded": "2026-12-26T21:45:09+00:00"
  },
  {
-  "id": "jb-171990",
-  "title": "CEO - AI Stockbroking",
-  "company": "BJAK",
-  "location": "Worldwide - verify eligibility",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobicy.com/jobs/171990-ceo-ai-stockbroking",
-  "source": "Jobicy",
-  "sourceUrl": "https://jobicy.com/jobs/171990-ceo-ai-stockbroking",
-  "date": "2026-12-26T21:42:43+00:00",
-  "dateAdded": "2026-12-26T21:42:43+00:00"
- },
- {
-  "id": "jb-171989",
-  "title": "CEO - AI Investing",
-  "company": "BJAK",
-  "location": "Worldwide - verify eligibility",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobicy.com/jobs/171989-ceo-ai-investing",
-  "source": "Jobicy",
-  "sourceUrl": "https://jobicy.com/jobs/171989-ceo-ai-investing",
-  "date": "2026-12-26T21:42:41+00:00",
-  "dateAdded": "2026-12-26T21:42:41+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/elevate-rentals/jobs/full-time-leasing-operations-lead",
   "title": "Full-Time Leasing Operations Lead",
   "company": "Elevate Rentals",
@@ -349,19 +336,6 @@
   "sourceUrl": "https://himalayas.app/companies/everything/jobs/devops-engineer?utm_source=api",
   "date": "2026-12-26T20:40:43+00:00",
   "dateAdded": "2026-12-26T20:40:43+00:00"
- },
- {
-  "id": "jb-171972",
-  "title": "Engineering Lead",
-  "company": "BJAK",
-  "location": "Worldwide - verify eligibility",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobicy.com/jobs/171972-engineering-lead",
-  "source": "Jobicy",
-  "sourceUrl": "https://jobicy.com/jobs/171972-engineering-lead",
-  "date": "2026-12-26T20:10:38+00:00",
-  "dateAdded": "2026-12-26T20:10:38+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/cai-io/jobs/devops-engineer-ai-platform-operations-integration",
