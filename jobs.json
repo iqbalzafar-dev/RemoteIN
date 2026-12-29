@@ -1,5 +1,18 @@
 [
  {
+  "id": "jb-172968",
+  "title": "Senior Data Engineer",
+  "company": "WOO X",
+  "location": "APAC",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobicy.com/jobs/172968-senior-data-engineer",
+  "source": "Jobicy",
+  "sourceUrl": "https://jobicy.com/jobs/172968-senior-data-engineer",
+  "date": "2026-12-29T03:17:51+00:00",
+  "dateAdded": "2026-12-29T03:17:51+00:00"
+ },
+ {
   "id": "hm-https://himalayas.app/companies/phdata/jobs/sr-data-engineer",
   "title": "Sr. Data Engineer",
   "company": "phData",
@@ -592,19 +605,6 @@
   "sourceUrl": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship?utm_source=api",
   "date": "2026-12-27T09:09:37+00:00",
   "dateAdded": "2026-12-27T09:09:37+00:00"
- },
- {
-  "id": "jb-172093",
-  "title": "Business Unit Head - Thailand",
-  "company": "BJAK",
-  "location": "APAC",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobicy.com/jobs/172093-business-unit-head-thailand",
-  "source": "Jobicy",
-  "sourceUrl": "https://jobicy.com/jobs/172093-business-unit-head-thailand",
-  "date": "2026-12-27T05:32:35+00:00",
-  "dateAdded": "2026-12-27T05:32:35+00:00"
  },
  {
   "id": "rok-1139538",
@@ -2892,14 +2892,14 @@
  },
  {
   "id": "rok-1139468",
-  "title": "Work from Home CSR Needed Urgently $6k Monthly",
+  "title": "$6K Monthly Customer Service Agent",
   "company": "LaBottega USA",
   "location": "Worldwide - verify eligibility",
   "category": "Non-Tech",
   "remoteType": "confirmed",
-  "url": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468",
+  "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
   "source": "Remote OK",
-  "sourceUrl": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468",
+  "sourceUrl": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
   "date": "2026-12-23T16:19:41+00:00",
   "dateAdded": "2026-12-23T16:19:41+00:00"
  },
@@ -7520,17 +7520,6 @@
   "url": "https://jobs.ashbyhq.com/supabase/ab8d1463-bc97-417f-97b1-bfc1fe619b3e",
   "date": "2026-09-23T13:58:42+00:00",
   "dateAdded": "2026-09-23T13:58:42+00:00"
- },
- {
-  "id": "ab-supabase-8e4ddc16-6308-432a-acea-55709c15ddc7",
-  "title": "AWS Partner Marketing Manager",
-  "company": "Supabase",
-  "location": "Worldwide - verify eligibility",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobs.ashbyhq.com/supabase/8e4ddc16-6308-432a-acea-55709c15ddc7",
-  "date": "2026-09-22T15:00:43+00:00",
-  "dateAdded": "2026-09-22T15:00:43+00:00"
  },
  {
   "id": "lv-toptal-b1f7d516-6584-4b85-9b56-5acc7042cf36",
