@@ -1,5 +1,18 @@
 [
  {
+  "id": "jb-173452",
+  "title": "Data Engineer",
+  "company": "WIN Home Inspection",
+  "location": "APAC",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobicy.com/jobs/173452-data-engineer-2",
+  "source": "Jobicy",
+  "sourceUrl": "https://jobicy.com/jobs/173452-data-engineer-2",
+  "date": "2026-12-30T11:16:23+00:00",
+  "dateAdded": "2026-12-30T11:16:23+00:00"
+ },
+ {
   "id": "hm-https://himalayas.app/companies/teikametrics/jobs/account-manager-3650329804",
   "title": "Account Manager",
   "company": "Teikametrics",
@@ -403,6 +416,19 @@
   "dateAdded": "2026-12-29T17:02:38+00:00"
  },
  {
+  "id": "rok-1139578",
+  "title": "Founding Software Engineer",
+  "company": "Neuroscale AI",
+  "location": "Worldwide - verify eligibility",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+  "source": "Remote OK",
+  "sourceUrl": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+  "date": "2026-12-29T16:01:06+00:00",
+  "dateAdded": "2026-12-29T16:01:06+00:00"
+ },
+ {
   "id": "hm-https://himalayas.app/companies/jobs-boredpanda/jobs/freelance-3d-character-rigger-animator",
   "title": "Freelance 3D Character Rigger & Animator",
   "company": "bored panda",
@@ -531,6 +557,19 @@
   "sourceUrl": "https://himalayas.app/companies/concentrix/jobs/professional-i-wfm-planning-scheduling?utm_source=api",
   "date": "2026-12-29T11:11:09+00:00",
   "dateAdded": "2026-12-29T11:11:09+00:00"
+ },
+ {
+  "id": "rok-1139568",
+  "title": "Accountant- Netsuite",
+  "company": "Uvation",
+  "location": "Asia",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://remoteOK.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
+  "source": "Remote OK",
+  "sourceUrl": "https://remoteOK.com/remote-jobs/remote-accountant-netsuite-uvation-1139568",
+  "date": "2026-12-29T10:40:04+00:00",
+  "dateAdded": "2026-12-29T10:40:04+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/rezifi/jobs/social-media-and-video-intern",
@@ -1203,19 +1242,6 @@
   "url": "https://jobs.lever.co/gohighlevel/423a5f0e-04ae-413f-b9bd-ccd78636723a",
   "date": "2026-12-28T07:09:20+00:00",
   "dateAdded": "2026-12-28T07:09:20+00:00"
- },
- {
-  "id": "jb-172367",
-  "title": "Workforce Management - Real Time Analyst",
-  "company": "Clipboard",
-  "location": "APAC",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobicy.com/jobs/172367-workforce-management-real-time-analyst-4",
-  "source": "Jobicy",
-  "sourceUrl": "https://jobicy.com/jobs/172367-workforce-management-real-time-analyst-4",
-  "date": "2026-12-28T03:55:34+00:00",
-  "dateAdded": "2026-12-28T03:55:34+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/clera/jobs/head-of-compliance-8537679495",
@@ -7845,6 +7871,17 @@
   "dateAdded": "2026-09-21T13:03:45+00:00"
  },
  {
+  "id": "lv-netomi-02b45afd-5a49-41b2-a244-b0ca76306692",
+  "title": "Data Engineer I",
+  "company": "Netomi",
+  "location": "Remote - India; India",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobs.lever.co/netomi/02b45afd-5a49-41b2-a244-b0ca76306692",
+  "date": "2026-09-21T12:58:12+00:00",
+  "dateAdded": "2026-09-21T12:58:12+00:00"
+ },
+ {
   "id": "lv-gohighlevel-0dcefcc6-3306-40d5-a8b2-3a227718e51c",
   "title": "Staff Engineer - Backend",
   "company": "Gohighlevel",
@@ -8503,17 +8540,6 @@
   "url": "https://jobs.lever.co/gohighlevel/aa1ac843-c6a4-471f-8783-de8089e9d325",
   "date": "2026-05-05T07:29:32+00:00",
   "dateAdded": "2026-05-05T07:29:32+00:00"
- },
- {
-  "id": "gh-databricks-8503068002",
-  "title": "Manager - FDE (Forward Deployed Engineering)",
-  "company": "Databricks",
-  "location": "Remote - India; Karnataka, India",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002",
-  "date": "2026-04-14T03:20:55+00:00",
-  "dateAdded": "2026-04-14T03:20:55+00:00"
  },
  {
   "id": "ab-clickhouse-c3a55a5b-479c-409c-b5c5-8e0eec6b25f2",
