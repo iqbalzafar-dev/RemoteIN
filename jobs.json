@@ -1,5 +1,16 @@
 [
  {
+  "id": "gh-canonical-8523244",
+  "title": "Senior HR Generalist - APAC",
+  "company": "Canonical",
+  "location": "Home Based - APAC; Home Based - Worldwide",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://job-boards.greenhouse.io/canonical/jobs/8523244",
+  "date": "2026-12-31T15:03:34+00:00",
+  "dateAdded": "2026-12-31T15:03:34+00:00"
+ },
+ {
   "id": "hm-https://himalayas.app/companies/freightos/jobs/l1-customer-support-specialist-night-shift-us-hours",
   "title": "L1 Customer Support Specialist (Night Shift - US hours)",
   "company": "Freightos",
@@ -11,6 +22,19 @@
   "sourceUrl": "https://himalayas.app/companies/freightos/jobs/l1-customer-support-specialist-night-shift-us-hours?utm_source=api",
   "date": "2026-12-31T09:54:18+00:00",
   "dateAdded": "2026-12-31T09:54:18+00:00"
+ },
+ {
+  "id": "jb-173798",
+  "title": "Construction Schedule Analyst",
+  "company": "Doxel",
+  "location": "APAC",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobicy.com/jobs/173798-construction-schedule-analyst",
+  "source": "Jobicy",
+  "sourceUrl": "https://jobicy.com/jobs/173798-construction-schedule-analyst",
+  "date": "2026-12-31T09:50:55+00:00",
+  "dateAdded": "2026-12-31T09:50:55+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/conduent/jobs/benefits-administration-services-associate-iv",
@@ -475,6 +499,19 @@
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5085260101",
   "date": "2026-12-30T15:22:59+00:00",
   "dateAdded": "2026-12-30T15:22:59+00:00"
+ },
+ {
+  "id": "rok-1139593",
+  "title": "Senior Account Executive - Inbound Sales",
+  "company": "BrowserStack",
+  "location": "Asia",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-inbound-sales-browserstack-1139593",
+  "source": "Remote OK",
+  "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-inbound-sales-browserstack-1139593",
+  "date": "2026-12-30T15:00:05+00:00",
+  "dateAdded": "2026-12-30T15:00:05+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/netapp/jobs/software-engineer-cloud-distributed-java-python-bangalore-karnataka-i",
@@ -4471,6 +4508,19 @@
   "dateAdded": "2026-12-23T07:22:51+00:00"
  },
  {
+  "id": "hm-https://himalayas.app/companies/crowdstrike/jobs/implementation-engineer-identity-threat-detection-response-remote-ind",
+  "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+  "company": "Crowdstrike",
+  "location": "India",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/crowdstrike/jobs/implementation-engineer-identity-threat-detection-response-remote-ind?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/crowdstrike/jobs/implementation-engineer-identity-threat-detection-response-remote-ind?utm_source=api",
+  "date": "2026-12-23T05:06:44+00:00",
+  "dateAdded": "2026-12-23T05:06:44+00:00"
+ },
+ {
   "id": "hm-https://himalayas.app/companies/fortive/jobs/senior-ai-ml-engineer",
   "title": "Senior AI / ML Engineer",
   "company": "Fortive",
@@ -4482,19 +4532,6 @@
   "sourceUrl": "https://himalayas.app/companies/fortive/jobs/senior-ai-ml-engineer?utm_source=api",
   "date": "2026-12-23T04:55:13+00:00",
   "dateAdded": "2026-12-23T04:55:13+00:00"
- },
- {
-  "id": "rok-1139453",
-  "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
-  "company": "CrowdStrike",
-  "location": "Asia",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
-  "source": "Remote OK",
-  "sourceUrl": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
-  "date": "2026-12-23T04:40:22+00:00",
-  "dateAdded": "2026-12-23T04:40:22+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/alvotech/jobs/customer-service-lead",
@@ -4744,19 +4781,6 @@
   "dateAdded": "2026-12-22T23:20:21+00:00"
  },
  {
-  "id": "rok-1139436",
-  "title": "Video Editor",
-  "company": "Awe Inspired",
-  "location": "Worldwide - verify eligibility",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
-  "source": "Remote OK",
-  "sourceUrl": "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
-  "date": "2026-12-22T22:51:47+00:00",
-  "dateAdded": "2026-12-22T22:51:47+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/center-for-international-sustainable-development-law/jobs/international-legal-research-group",
   "title": "International Legal Research Group",
   "company": "Center for International Sustainable Development Law",
@@ -4859,19 +4883,6 @@
   "sourceUrl": "https://himalayas.app/companies/mintskill-hr-solutions-llp/jobs/business-development-manager-technology-services-zoho-business-automation?utm_source=api",
   "date": "2026-12-22T20:51:15+00:00",
   "dateAdded": "2026-12-22T20:51:15+00:00"
- },
- {
-  "id": "rok-1139429",
-  "title": "GCP Cloud Administrator",
-  "company": "Rackspace",
-  "location": "Asia",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429",
-  "source": "Remote OK",
-  "sourceUrl": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429",
-  "date": "2026-12-22T20:40:21+00:00",
-  "dateAdded": "2026-12-22T20:40:21+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/sage/jobs/senior-executive-research-pillar-rp",
@@ -9460,17 +9471,6 @@
   "url": "https://job-boards.greenhouse.io/canonical/jobs/4581200",
   "date": "2023-07-19T20:46:09+00:00",
   "dateAdded": "2023-07-19T20:46:09+00:00"
- },
- {
-  "id": "lv-toptal-6bcab03e-69d7-4633-8676-9d5ab5f07f2d",
-  "title": "Senior Recruiter",
-  "company": "Toptal",
-  "location": "Worldwide - verify eligibility",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobs.lever.co/toptal/6bcab03e-69d7-4633-8676-9d5ab5f07f2d",
-  "date": "2023-07-17T19:05:21+00:00",
-  "dateAdded": "2023-07-17T19:05:21+00:00"
  },
  {
   "id": "gh-canonical-4981245",
