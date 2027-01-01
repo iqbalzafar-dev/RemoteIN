@@ -1,5 +1,18 @@
 [
  {
+  "id": "jb-174097",
+  "title": "Commercial Account Manager",
+  "company": "Motive",
+  "location": "APAC",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://jobicy.com/jobs/174097-commercial-account-manager",
+  "source": "Jobicy",
+  "sourceUrl": "https://jobicy.com/jobs/174097-commercial-account-manager",
+  "date": "2027-01-01T02:12:16+00:00",
+  "dateAdded": "2027-01-01T02:12:16+00:00"
+ },
+ {
   "id": "gh-canonical-8523244",
   "title": "Senior HR Generalist - APAC",
   "company": "Canonical",
@@ -1112,45 +1125,6 @@
   "dateAdded": "2026-12-29T21:37:20+00:00"
  },
  {
-  "id": "jb-173223",
-  "title": "Senior Software Engineer",
-  "company": "Convera",
-  "location": "APAC",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobicy.com/jobs/173223-senior-software-engineer",
-  "source": "Jobicy",
-  "sourceUrl": "https://jobicy.com/jobs/173223-senior-software-engineer",
-  "date": "2026-12-29T19:06:33+00:00",
-  "dateAdded": "2026-12-29T19:06:33+00:00"
- },
- {
-  "id": "jb-173210",
-  "title": "VIP Relationship Manager, Northeast Asia",
-  "company": "OKX",
-  "location": "APAC",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobicy.com/jobs/173210-vip-relationship-manager-northeast-asia",
-  "source": "Jobicy",
-  "sourceUrl": "https://jobicy.com/jobs/173210-vip-relationship-manager-northeast-asia",
-  "date": "2026-12-29T18:36:00+00:00",
-  "dateAdded": "2026-12-29T18:36:00+00:00"
- },
- {
-  "id": "jb-173204",
-  "title": "VIP Lead, Northeast Asia",
-  "company": "OKX",
-  "location": "APAC",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobicy.com/jobs/173204-vip-lead-northeast-asia",
-  "source": "Jobicy",
-  "sourceUrl": "https://jobicy.com/jobs/173204-vip-lead-northeast-asia",
-  "date": "2026-12-29T18:35:32+00:00",
-  "dateAdded": "2026-12-29T18:35:32+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/learntastic/jobs/data-analytics-and-optimization-specialist",
   "title": "Data Analytics and Optimization Specialist",
   "company": "Learntastic",
@@ -1201,19 +1175,6 @@
   "sourceUrl": "https://himalayas.app/companies/turing/jobs/hong-kong-chinese-prompt-quality-evaluator?utm_source=api",
   "date": "2026-12-29T14:27:46+00:00",
   "dateAdded": "2026-12-29T14:27:46+00:00"
- },
- {
-  "id": "jb-173114",
-  "title": "Regional Sales Manager - Southeast Asia",
-  "company": "Echodyne",
-  "location": "APAC",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://jobicy.com/jobs/173114-regional-sales-manager-southeast-asia",
-  "source": "Jobicy",
-  "sourceUrl": "https://jobicy.com/jobs/173114-regional-sales-manager-southeast-asia",
-  "date": "2026-12-29T12:31:23+00:00",
-  "dateAdded": "2026-12-29T12:31:23+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/gusti-leder-gmbh/jobs/customer-support-specialist-backup-support",
@@ -2395,6 +2356,19 @@
   "dateAdded": "2026-12-25T20:32:18+00:00"
  },
  {
+  "id": "hm-https://himalayas.app/companies/broadcom/jobs/solutions-engineer-management-india-delhi-remote",
+  "title": "Solutions Engineer Management (India, Delhi, Remote)",
+  "company": "Broadcom",
+  "location": "India",
+  "category": "Non-Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/broadcom/jobs/solutions-engineer-management-india-delhi-remote?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/broadcom/jobs/solutions-engineer-management-india-delhi-remote?utm_source=api",
+  "date": "2026-12-25T20:10:01+00:00",
+  "dateAdded": "2026-12-25T20:10:01+00:00"
+ },
+ {
   "id": "hm-https://himalayas.app/companies/crowdstrike/jobs/services-sales-manager-incident-response-triage-remote-ind",
   "title": "Services Sales Manager - Incident Response Triage (Remote, IND)",
   "company": "Crowdstrike",
@@ -3381,6 +3355,19 @@
   "sourceUrl": "https://himalayas.app/companies/volga-partners/jobs/ob-gyns-neurologists-clinical-ai-evaluation-global-remote?utm_source=api",
   "date": "2026-12-24T22:38:07+00:00",
   "dateAdded": "2026-12-24T22:38:07+00:00"
+ },
+ {
+  "id": "hm-https://himalayas.app/companies/oportun/jobs/senior-staff-software-engineer-r14418",
+  "title": "Senior Staff Software Engineer (R14418)",
+  "company": "Oportun",
+  "location": "India",
+  "category": "Tech",
+  "remoteType": "confirmed",
+  "url": "https://himalayas.app/companies/oportun/jobs/senior-staff-software-engineer-r14418?utm_source=api",
+  "source": "Himalayas",
+  "sourceUrl": "https://himalayas.app/companies/oportun/jobs/senior-staff-software-engineer-r14418?utm_source=api",
+  "date": "2026-12-24T22:37:59+00:00",
+  "dateAdded": "2026-12-24T22:37:59+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/alpaca/jobs/product-manager-global-stocks-product-manager-global-stocks-apac",
@@ -4612,19 +4599,6 @@
   "dateAdded": "2026-12-23T02:45:35+00:00"
  },
  {
-  "id": "rok-1139447",
-  "title": "Senior Staff Software Engineer (R14418)",
-  "company": "Oportun",
-  "location": "Asia",
-  "category": "Tech",
-  "remoteType": "confirmed",
-  "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
-  "source": "Remote OK",
-  "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
-  "date": "2026-12-23T02:40:22+00:00",
-  "dateAdded": "2026-12-23T02:40:22+00:00"
- },
- {
   "id": "hm-https://himalayas.app/companies/hire-hangar/jobs/growth-marketing-associate",
   "title": "Growth & Marketing Associate",
   "company": "Hire Hangar",
@@ -4766,19 +4740,6 @@
   "sourceUrl": "https://himalayas.app/companies/danaher/jobs/strategic-account-manager-india-ahmedabad-mumbai?utm_source=api",
   "date": "2026-12-22T23:54:13+00:00",
   "dateAdded": "2026-12-22T23:54:13+00:00"
- },
- {
-  "id": "rok-1139438",
-  "title": "Solutions Engineer Management (India, Bangalore, Remote)",
-  "company": "Broadcom",
-  "location": "Asia",
-  "category": "Non-Tech",
-  "remoteType": "confirmed",
-  "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
-  "source": "Remote OK",
-  "sourceUrl": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
-  "date": "2026-12-22T23:20:21+00:00",
-  "dateAdded": "2026-12-22T23:20:21+00:00"
  },
  {
   "id": "hm-https://himalayas.app/companies/center-for-international-sustainable-development-law/jobs/international-legal-research-group",
